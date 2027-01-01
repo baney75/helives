@@ -33,3 +33,29 @@ it('rejects external redirect targets and HTML upstream errors', async () => {
   expect((await serveRecording(req(), assets)).status).toBe(502)
   expect(upstream).toHaveBeenCalledTimes(2)
 })
+
+it('returns a controlled error if the manifest binding fails', async () => {
+  const failed = { fetch: vi.fn().mockRejectedValue(new Error('offline')) } as unknown as Fetcher
+  expect((await serveRecording(req(), failed)).status).toBe(502)
+})
+
+it.each(['', 'bytes 8-15/80', 'bytes 0-7/5', 'bytes 0-3/80'])('rejects broken partial audio %s', async value => {
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('12345678', {
+    status: 206, headers: { 'content-type': 'audio/mpeg', 'content-range': value },
+  })))
+  expect((await serveRecording(req(), assets)).status).toBe(502)
+})
+
+it('stops waiting when a recording host never returns headers', async () => {
+  vi.useFakeTimers()
+  try {
+    vi.stubGlobal('fetch', vi.fn((_url, { signal }) => new Promise((_resolve, reject) => {
+      signal.addEventListener('abort', () => reject(new Error('timeout')))
+    })))
+    const pending = serveRecording(req(), assets)
+    await vi.advanceTimersByTimeAsync(15001)
+    expect((await pending).status).toBe(502)
+  } finally {
+    vi.useRealTimers()
+  }
+})

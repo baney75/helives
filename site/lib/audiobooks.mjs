@@ -34,10 +34,10 @@ export function buildAudiobooks(out, books, tracks) {
     out(bookPath, page({ title: book.title, path: bookPath, trail: [home, index, { title: book.title }], body: html`<div class="wrap narrow">
 <h1>${book.title}</h1><p class="lede">${book.author}</p>
 <p><a href="${book.url}">LibriVox recording and readers</a> · <a href="${book.rights_url}">Public-domain dedication</a></p>
-<section data-recording><h2>Listen</h2><p data-track-title aria-live="polite">${book.tracks[0].title}</p>
+<section data-recording><h2>Listen</h2><div class="recording-player"><p data-track-title aria-live="polite">${book.tracks[0].title}</p>
 <audio controls preload="none" aria-label="Audiobook player" src="${src(0)}" style="width:100%"></audio>
-<p data-play-error hidden>Audio could not load. Try the section again or <a href="${book.url}">listen at LibriVox</a>.</p>
-<ol class="list">${book.tracks.map((t,i) => html`<li><a data-track href="${src(i)}" aria-current="${i === 0 ? 'true' : 'false'}">${i+1}. ${t.title}</a></li>`)}</ol></section>
+<p data-play-error hidden>Audio could not load. Try the section again or <a href="${book.url}">listen at LibriVox</a>.</p></div>
+<ol class="list">${book.tracks.map((t,i) => html`<li id="section-${i+1}"><a data-track href="${src(i)}" aria-current="${i === 0 ? 'true' : 'false'}">${i+1}. ${t.title}</a></li>`)}</ol></section>
 <script defer src="/assets/audiobooks.js"></script></div>` }))
   }
 }

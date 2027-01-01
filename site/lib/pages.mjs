@@ -1,4 +1,5 @@
 import { esc, html, number, plain, raw, readingTime } from './html.mjs'
+import { painting } from './scripture-guides.mjs'
 import { icon } from './icons.mjs'
 import { page } from './layout.mjs'
 import { COLLECTION, COLLECTIONS } from './load.mjs'
@@ -153,7 +154,7 @@ export function homePage(ctx) {
 <p class="continue" id="continue" hidden>Continue reading: <a href="/"></a></p>
 <p class="meta">${number(ctx.works.length)} works · ${number(total)} words · all public domain</p>
 </div>
-<section class="picture-feature"><img src="/media/guides/exodus-emmaus.webp" alt="Israel crossing the sea and Jesus breaking bread at Emmaus" width="1774" height="887"><div><h2><a href="/guides/">Christ across the Testaments</a></h2><p>Read the Exodus beside the Last Supper, Isaiah beside the cross, and the prophets beside the road to Emmaus.</p></div></section>
+<section class="picture-feature">${painting('emmaus', '/guides/')}<div><p class="kicker">An illustrated reading</p><h2><a href="/guides/">Christ across the Testaments</a></h2><p>Where do the disciples recognize Jesus? Look at the hands around Caravaggio’s table, then read the story in Luke. Follow eight scenes from Creation to the New Jerusalem.</p></div></section>
 <section aria-labelledby="lib-h"><div class="sec-head"><h2 id="lib-h">The library</h2><a href="/authors/">All authors by date</a></div>
 <div class="shelves">${cols}</div></section>
 <section aria-labelledby="begin-h"><div class="sec-head"><h2 id="begin-h">Begin here</h2></div><ul class="list">${begin}</ul></section>

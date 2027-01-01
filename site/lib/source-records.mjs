@@ -2,6 +2,7 @@
 import { execFileSync } from 'node:child_process'
 import { join } from 'node:path'
 import { html, number } from './html.mjs'
+import { ROOT } from './load.mjs'
 import { page } from './layout.mjs'
 import { pager } from './pages.mjs'
 
@@ -9,13 +10,10 @@ const home = { title: 'Library', href: '/' }
 const hub = { title: 'Source collections', href: '/sources/' }
 const pageSize = 40
 
-export function readRecords(directory, name) {
-  const script = [
-    'import csv, json, sys',
-    'with open(sys.argv[1], newline="", encoding="utf-8-sig") as handle:',
-    '    json.dump(list(csv.DictReader(handle)), sys.stdout, ensure_ascii=False)',
-  ].join('\n')
-  return JSON.parse(execFileSync('python3', ['-c', script, join(directory, name + '.csv')], {
+export function readRecords(directory, name, download) {
+  const args = [join(ROOT, 'pipeline', 'source_catalog.py'), directory, name]
+  if (download) args.push(download)
+  return JSON.parse(execFileSync('python3', args, {
     encoding: 'utf8', maxBuffer: 128 * 1024 * 1024,
   }))
 }
@@ -128,11 +126,11 @@ function groupPath(key, group, n = 1) {
   return n === 1 ? base : base + n + '/'
 }
 
-export function buildSourceRecords(out, directory) {
+export function buildSourceRecords(out, directory, downloadDir) {
   const shelfLinks = []
   for (const collection of collections) {
     const { key, title, summary, record } = collection
-    const rows = readRecords(directory, key)
+    const rows = readRecords(directory, key, downloadDir && join(downloadDir, key + '.csv'))
     const groups = collection.groups(rows).filter(group => group.rows.length)
     if (groups.reduce((sum, group) => sum + group.rows.length, 0) !== rows.length) {
       throw new Error('Unclassified source records in ' + key)

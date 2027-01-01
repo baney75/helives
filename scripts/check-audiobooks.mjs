@@ -6,6 +6,22 @@ const base = process.argv[2] || 'http://localhost:8841'
 const browser = await chromium.launch({ channel: 'chrome' })
 try {
   const tab = await browser.newPage({ viewport: { width: 390, height: 844 } })
+  await tab.goto(base + '/guides/')
+  await tab.getByRole('link', { name: 'Listen to Ryle on the road to Emmaus' }).click()
+  await tab.waitForFunction(() => {
+    const el = document.querySelector('audio')
+    return el && el.src.endsWith('/lv-8307/74.mp3') && el.paused &&
+      document.querySelector('[data-track-title]').textContent.includes('Luke 24:13-35')
+  })
+  await tab.evaluate(() => document.fonts.ready)
+  await tab.waitForFunction(() => {
+    const row = document.querySelector('#section-74 a').getBoundingClientRect()
+    const bar = document.querySelector('audio').getBoundingClientRect()
+    return bar.top >= 0 && row.top >= bar.bottom && row.bottom < innerHeight
+  }, undefined, { timeout: 5000 })
+  const position = await tab.locator('#section-74 a').boundingBox()
+  const controls = await tab.locator('audio').boundingBox()
+  assert.ok(controls.y >= 0 && position.y >= controls.y + controls.height && position.y + position.height < 844)
   await tab.goto(base)
   await tab.getByRole('link', { name: 'Audiobooks', exact: true }).first().click()
   await tab.getByLabel('Filter by title or author').fill('dymer')
@@ -22,7 +38,11 @@ try {
   })
   await player.evaluate(el => { el.currentTime = el.duration - 0.5 })
   await tab.waitForFunction(() => document.querySelectorAll('[data-track]')[1].getAttribute('aria-current') === 'true')
-  await tab.waitForFunction(() => document.querySelector('audio').currentTime > 0.2)
+  await tab.waitForFunction(() => {
+    const el = document.querySelector('audio')
+    return el.currentSrc === document.querySelectorAll('[data-track]')[1].href &&
+      !el.paused && !el.ended && el.currentTime > 0.2
+  })
   await player.evaluate(el => el.pause())
   const range = await tab.request.get(new URL(await chapters.first().getAttribute('href'), base).href, { headers: { Range: 'bytes=0-15' } })
   assert.equal(range.status(), 206)

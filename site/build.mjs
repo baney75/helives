@@ -133,12 +133,11 @@ function main() {
   out('/videos/', P.videosPage(ctx))
   const sources = join(ROOT, 'data', 'sources')
   buildScriptureGuides(out, ctx)
-  buildSourceRecords(out, sources)
-  for (const name of ['books.csv', 'nde.csv', 'miracles.csv', 'arguments.csv', 'possession.csv', 'wesley.csv', 'audiobooks.csv', 'audiotracks.csv']) {
-    mkdirSync(join(dl, 'sources'), { recursive: true })
-    copyFileSync(join(sources, name), join(dl, 'sources', name))
-  }
-  buildAudiobooks(out, readRecords(sources, 'audiobooks'), readRecords(sources, 'audiotracks'))
+  const sourceDownloads = join(dl, 'sources')
+  mkdirSync(sourceDownloads, { recursive: true })
+  buildSourceRecords(out, sources, sourceDownloads)
+  const catalog = name => readRecords(sources, name, join(sourceDownloads, name + '.csv'))
+  buildAudiobooks(out, catalog('audiobooks'), catalog('audiotracks'))
   out('/articles/', P.articlesPage(ctx))
   if (ctx.evidence) {
     out('/evidence/', evidenceHub(ctx))
