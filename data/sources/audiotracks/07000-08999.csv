@@ -1,0 +1,933 @@
+book_id,section_number,title,audio_url,duration_seconds
+lv-7044,1,1 - Letter of Martin Luther to Pope Leo X,https://archive.org/download/concerning_christian_liberty_1209_librivox/concerningchristianliberty_1_luther_64kb.mp3,1368
+lv-7044,2,2 - The Freedom of Faith,https://archive.org/download/concerning_christian_liberty_1209_librivox/concerningchristianliberty_2_luther_64kb.mp3,2388
+lv-7044,3,3 - The Bond of Love,https://archive.org/download/concerning_christian_liberty_1209_librivox/concerningchristianliberty_3_luther_64kb.mp3,2259
+lv-7044,4,4 - Conclusion,https://archive.org/download/concerning_christian_liberty_1209_librivox/concerningchristianliberty_4_luther_64kb.mp3,882
+lv-7065,1,0 - Introductory Letter to Hermann Tulichius,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_0_luther_64kb.mp3,1157
+lv-7065,2,1 - Concerning the Lord's Supper - A,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_1_luther_64kb.mp3,2126
+lv-7065,3,2 - Concerning the Lord's Supper - B,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_2_luther_64kb.mp3,3288
+lv-7065,4,3 - Concerning the Sacrament of Baptism,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_3_luther_64kb.mp3,3717
+lv-7065,5,4 - Concerning the Sacrament of Penance,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_4_luther_64kb.mp3,1458
+lv-7065,6,5 - Of Confirmation and Of Matrimony,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_5_luther_64kb.mp3,2102
+lv-7065,7,6 - Of Orders,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_6_luther_64kb.mp3,1483
+lv-7065,8,7 - Of Extreme Unction,https://archive.org/download/babyloniancaptivity_jl_librivox/babyloniancaptivity_7_luther_64kb.mp3,1283
+lv-7151,1,00 - Preface,https://archive.org/download/divine_healing_1212_librivox/divinehealing_00_murray_64kb.mp3,67
+lv-7151,2,01 - Pardon and Healing,https://archive.org/download/divine_healing_1212_librivox/divinehealing_01_murray_64kb.mp3,411
+lv-7151,3,02 - Because of Your Unbelief,https://archive.org/download/divine_healing_1212_librivox/divinehealing_02_murray_64kb.mp3,429
+lv-7151,4,03 - Jesus and the Doctors,https://archive.org/download/divine_healing_1212_librivox/divinehealing_03_murray_64kb.mp3,359
+lv-7151,5,04 - Health and Salvation in the Name of Jesus,https://archive.org/download/divine_healing_1212_librivox/divinehealing_04_murray_64kb.mp3,353
+lv-7151,6,05 - Not by Our Own Power,https://archive.org/download/divine_healing_1212_librivox/divinehealing_05_murray_64kb.mp3,373
+lv-7151,7,06 - According to the Measure of Faith,https://archive.org/download/divine_healing_1212_librivox/divinehealing_06_murray_64kb.mp3,383
+lv-7151,8,07 - The Way of Faith,https://archive.org/download/divine_healing_1212_librivox/divinehealing_07_murray_64kb.mp3,371
+lv-7151,9,08 - Your Body is the Temple of the Holy Ghost,https://archive.org/download/divine_healing_1212_librivox/divinehealing_08_murray_64kb.mp3,385
+lv-7151,10,09 - The Body for the Lord,https://archive.org/download/divine_healing_1212_librivox/divinehealing_09_murray_64kb.mp3,364
+lv-7151,11,10 - The Lord for the Body,https://archive.org/download/divine_healing_1212_librivox/divinehealing_10_murray_64kb.mp3,357
+lv-7151,12,11 - Do Not Consider Your Body,https://archive.org/download/divine_healing_1212_librivox/divinehealing_11_murray_64kb.mp3,321
+lv-7151,13,12 - Discipline and Sanctification,https://archive.org/download/divine_healing_1212_librivox/divinehealing_12_murray_64kb.mp3,403
+lv-7151,14,13 - Sickness and Death,https://archive.org/download/divine_healing_1212_librivox/divinehealing_13_murray_64kb.mp3,329
+lv-7151,15,14 - The Holy Spirit the Spirit of Healing,https://archive.org/download/divine_healing_1212_librivox/divinehealing_14_murray_64kb.mp3,306
+lv-7151,16,15 - Persevering Prayer,https://archive.org/download/divine_healing_1212_librivox/divinehealing_15_murray_64kb.mp3,368
+lv-7151,17,16 - Let Him that is Healed Glorify God,https://archive.org/download/divine_healing_1212_librivox/divinehealing_16_murray_64kb.mp3,328
+lv-7151,18,17 - The Need of a Manifestation of God's Power,https://archive.org/download/divine_healing_1212_librivox/divinehealing_17_murray_64kb.mp3,311
+lv-7151,19,18 - Sin and Sickness,https://archive.org/download/divine_healing_1212_librivox/divinehealing_18_murray_64kb.mp3,311
+lv-7151,20,19 - Jesus Bore Our Sicknesses,https://archive.org/download/divine_healing_1212_librivox/divinehealing_19_murray_64kb.mp3,370
+lv-7151,21,20 - Is Sickness a Chatisement?,https://archive.org/download/divine_healing_1212_librivox/divinehealing_20_murray_64kb.mp3,361
+lv-7151,22,21 - God's Prescription for the Sick,https://archive.org/download/divine_healing_1212_librivox/divinehealing_21_murray_64kb.mp3,312
+lv-7151,23,22 - The Lord that Healeth Thee,https://archive.org/download/divine_healing_1212_librivox/divinehealing_22_murray_64kb.mp3,355
+lv-7151,24,23 - Jesus Heals the Sick,https://archive.org/download/divine_healing_1212_librivox/divinehealing_23_murray_64kb.mp3,340
+lv-7151,25,24 - Fervent and Effectual Prayer,https://archive.org/download/divine_healing_1212_librivox/divinehealing_24_murray_64kb.mp3,391
+lv-7151,26,25 - Intercessory Prayer,https://archive.org/download/divine_healing_1212_librivox/divinehealing_25_murray_64kb.mp3,316
+lv-7151,27,26 - The Will of God,https://archive.org/download/divine_healing_1212_librivox/divinehealing_26_murray_64kb.mp3,384
+lv-7151,28,27 - The Lord's Healing,https://archive.org/download/divine_healing_1212_librivox/divinehealing_27_murray_64kb.mp3,405
+lv-7151,29,28 - Obedience and Health,https://archive.org/download/divine_healing_1212_librivox/divinehealing_28_murray_64kb.mp3,411
+lv-7151,30,29 - Job's Sickness and Healing,https://archive.org/download/divine_healing_1212_librivox/divinehealing_29_murray_64kb.mp3,402
+lv-7151,31,30 - The Prayer of Faith,https://archive.org/download/divine_healing_1212_librivox/divinehealing_30_murray_64kb.mp3,363
+lv-7151,32,31 - Anointing in the Name of the Lord,https://archive.org/download/divine_healing_1212_librivox/divinehealing_31_murray_64kb.mp3,308
+lv-7151,33,32 - Full Salvation Our Privilege,https://archive.org/download/divine_healing_1212_librivox/divinehealing_32_murray_64kb.mp3,869
+lv-7151,34,33 - Ye are the Branches,https://archive.org/download/divine_healing_1212_librivox/divinehealing_33_murray_64kb.mp3,1235
+lv-7222,1,01 - Carnal Christians,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_01_murray_64kb.mp3,1746
+lv-7222,2,02 - The Self Life,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_02_murray_64kb.mp3,1263
+lv-7222,3,03 - Waiting on God,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_03_murray_64kb.mp3,935
+lv-7222,4,04 - Entrance into Rest,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_04_murray_64kb.mp3,1125
+lv-7222,5,05 - Thy Kingdom Come,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_05_murray_64kb.mp3,1015
+lv-7222,6,06 - Christ Our Life,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_06_murray_64kb.mp3,1453
+lv-7222,7,07 - Christ's Humility Our Salvation,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_07_murray_64kb.mp3,1185
+lv-7222,8,08 - The Complete Surrender,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_08_murray_64kb.mp3,1319
+lv-7222,9,09 - Dead with Christ,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_09_murray_64kb.mp3,1645
+lv-7222,10,10 - Joy in the Holy Ghost,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_10_murray_64kb.mp3,1406
+lv-7222,11,11 - Triumph of Faith,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_11_murray_64kb.mp3,943
+lv-7222,12,12 - The Source of Power in Prayer,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_12_murray_64kb.mp3,1016
+lv-7222,13,13 - That God May Be All in All,https://archive.org/download/mastersindwelling_cs_librivox/mastersindwelling_13_murray_64kb.mp3,1352
+lv-7256,1,00 - Preface and Text,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_00_murray_64kb.mp3,514
+lv-7256,2,01 - First Day: All Ye Who Have Come to Him,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_01_murray_64kb.mp3,590
+lv-7256,3,02 - Second Day: And Ye Shall Find Rest to Your Souls,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_02_murray_64kb.mp3,726
+lv-7256,4,03 - Third Day: Trusting Him to Keep You,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_03_murray_64kb.mp3,617
+lv-7256,5,04 - Fourth Day: As the Branch in the Vine,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_04_murray_64kb.mp3,619
+lv-7256,6,"05 - Fifth Day: As You Came to Him, by Faith",https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_05_murray_64kb.mp3,860
+lv-7256,7,06 - Sixth Day: God Himself Has United You to HIm,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_06_murray_64kb.mp3,616
+lv-7256,8,07 - Seventh Day: As Your Wisdom,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_07_murray_64kb.mp3,685
+lv-7256,9,08 - Eighth Day: As Your Righteousness,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_08_murray_64kb.mp3,604
+lv-7256,10,09 - Ninth Day: As Your Sanctification,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_09_murray_64kb.mp3,827
+lv-7256,11,10 - Tenth Day: As Your Redemption,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_10_murray_64kb.mp3,604
+lv-7256,12,11 - Eleventh Day: The Crucified One,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_11_murray_64kb.mp3,666
+lv-7256,13,12 - Twelfth Day: God Himself Will Establish You in Him,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_12_murray_64kb.mp3,693
+lv-7256,14,13 - Thirteenth Day: Every Moment,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_13_murray_64kb.mp3,707
+lv-7256,15,14 - Fourteenth Day: Day by Day,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_14_murray_64kb.mp3,639
+lv-7256,16,15 - Fifteenth Day: At This Moment,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_15_murray_64kb.mp3,723
+lv-7256,17,16 - Sixteenth Day: Forsaking All for Him,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_16_murray_64kb.mp3,709
+lv-7256,18,17 - Seventeenth Day: Through the Holy Spirit,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_17_murray_64kb.mp3,659
+lv-7256,19,18 - Eighteenth Day: In Stillness of Soul,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_18_murray_64kb.mp3,662
+lv-7256,20,19 - Nineteenth Day: In Affliction and Trial,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_19_murray_64kb.mp3,621
+lv-7256,21,20 - Twentieth Day: That You May Bear Much Fruit,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_20_murray_64kb.mp3,658
+lv-7256,22,21 - Twenty-first Day: So Will You Have Power in Prayer,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_21_murray_64kb.mp3,672
+lv-7256,23,22 - Twenty-second Day: And in His Love,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_22_murray_64kb.mp3,695
+lv-7256,24,23 - Twenty-third Day: As Christ in the Father,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_23_murray_64kb.mp3,645
+lv-7256,25,24 - Twenty-fourth Day: Obeying His Commandments,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_24_murray_64kb.mp3,638
+lv-7256,26,25 - Twenty-fifth Day: That Your Joy May Be Full,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_25_murray_64kb.mp3,667
+lv-7256,27,26 - Twenty-sixth Day: And in Love to the Brethren,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_26_murray_64kb.mp3,635
+lv-7256,28,27 - Twenty-seventh Day: That You May Not Sin,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_27_murray_64kb.mp3,794
+lv-7256,29,28 - Twenty-eighth Day: As Your Strength,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_28_murray_64kb.mp3,684
+lv-7256,30,29 - Twenty-ninth Day: And Not In Self,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_29_murray_64kb.mp3,837
+lv-7256,31,30 - Thirtieth Day: As the Surety of the Covenant,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_30_murray_64kb.mp3,646
+lv-7256,32,31 - Thirty-first Day: The Glorified One,https://archive.org/download/abideinchrist_cs_librivox/abideinchrist_31_murray_64kb.mp3,641
+lv-7279,1,The Two Bears,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_1_ryle_64kb.mp3,1318
+lv-7279,2,Children Walking in the Truth,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_2_ryle_64kb.mp3,1673
+lv-7279,3,Little and Wise,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_3_ryle_64kb.mp3,1358
+lv-7279,4,No More Crying!,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_4_ryle_64kb.mp3,1401
+lv-7279,5,The Happy Little Girl,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_5_ryle_64kb.mp3,355
+lv-7279,6,Little Things,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_6_ryle_64kb.mp3,1287
+lv-7279,7,Seeking the Lord Early,https://archive.org/download/twobearsm_1212_ms_librivox/twobears_7_ryle_64kb.mp3,1604
+lv-7320,1,00 - Title Page and Preface,https://archive.org/download/spirituallife_cs_librivox/spirituallife_00_murray_64kb.mp3,103
+lv-7320,2,01 - Carnal or Spiritual,https://archive.org/download/spirituallife_cs_librivox/spirituallife_01_murray_64kb.mp3,1348
+lv-7320,3,02 - The Spirit of Life in Christ Jesus,https://archive.org/download/spirituallife_cs_librivox/spirituallife_02_murray_64kb.mp3,1636
+lv-7320,4,03 - The Fruit of the Spirit is Love,https://archive.org/download/spirituallife_cs_librivox/spirituallife_03_murray_64kb.mp3,1325
+lv-7320,5,04 - The Self-life - The Hindrance to the Spiritual Life,https://archive.org/download/spirituallife_cs_librivox/spirituallife_04_murray_64kb.mp3,1806
+lv-7320,6,05 - The Holy Spirit in Ephesians,https://archive.org/download/spirituallife_cs_librivox/spirituallife_05_murray_64kb.mp3,1574
+lv-7320,7,06 - Be Filled with the Spirit (1st lecture),https://archive.org/download/spirituallife_cs_librivox/spirituallife_06_murray_64kb.mp3,1670
+lv-7320,8,07 - Praying in the Power of the Holy Ghost,https://archive.org/download/spirituallife_cs_librivox/spirituallife_07_murray_64kb.mp3,1498
+lv-7320,9,08 - The Holy Spirit in Galatians,https://archive.org/download/spirituallife_cs_librivox/spirituallife_08_murray_64kb.mp3,1463
+lv-7320,10,09 - Be Filled with the Spirit (2nd lecture),https://archive.org/download/spirituallife_cs_librivox/spirituallife_09_murray_64kb.mp3,1480
+lv-7320,11,10 - Christ Bringing Us to God,https://archive.org/download/spirituallife_cs_librivox/spirituallife_10_murray_64kb.mp3,1407
+lv-7320,12,11 - Christ Liveth in Me,https://archive.org/download/spirituallife_cs_librivox/spirituallife_11_murray_64kb.mp3,1759
+lv-7320,13,12 - The Heavenly Treasure in the Earthen Vessel,https://archive.org/download/spirituallife_cs_librivox/spirituallife_12_murray_64kb.mp3,1561
+lv-7320,14,13 - Willing and Doing,https://archive.org/download/spirituallife_cs_librivox/spirituallife_13_murray_64kb.mp3,2241
+lv-7320,15,"14 - ""Yield Yourselves unto God""",https://archive.org/download/spirituallife_cs_librivox/spirituallife_14_murray_64kb.mp3,1902
+lv-7320,16,15 - Jesus Able to Keep,https://archive.org/download/spirituallife_cs_librivox/spirituallife_15_murray_64kb.mp3,2178
+lv-7320,17,16 - The Life of Rest,https://archive.org/download/spirituallife_cs_librivox/spirituallife_16_murray_64kb.mp3,1493
+lv-7322,1,01 - Book I Chapters 1-4 (Text 3),https://archive.org/download/physics_1303_librivox/physics_01_aristotle_64kb.mp3,1352
+lv-7322,2,02 - Book I Chapters 5-7 (Text 42),https://archive.org/download/physics_1303_librivox/physics_02_aristotle_64kb.mp3,1344
+lv-7322,3,03 - Book I Chapters 8-10 (Text 63),https://archive.org/download/physics_1303_librivox/physics_03_aristotle_64kb.mp3,1277
+lv-7322,4,04 - Book II Chapters 1-4 (Text 87),https://archive.org/download/physics_1303_librivox/physics_04_aristotle_64kb.mp3,1791
+lv-7322,5,05 - Book II Chapters 5-9 (Text 116),https://archive.org/download/physics_1303_librivox/physics_05_aristotle_64kb.mp3,1862
+lv-7322,6,06 - Book III Chapters 1-5 (Text 135),https://archive.org/download/physics_1303_librivox/physics_06_aristotle_64kb.mp3,1489
+lv-7322,7,07 - Book III Chapters 6-13 (Text 156),https://archive.org/download/physics_1303_librivox/physics_07_aristotle_64kb.mp3,1749
+lv-7322,8,08 - Book IV Chapters 1-7 (Text 177),https://archive.org/download/physics_1303_librivox/physics_08_aristotle_64kb.mp3,2012
+lv-7322,9,09 - Book IV Chapters 8-13 (Text 209),https://archive.org/download/physics_1303_librivox/physics_09_aristotle_64kb.mp3,1910
+lv-7322,10,10 - Book IV Chapters 14-20 (Text 238),https://archive.org/download/physics_1303_librivox/physics_10_aristotle_64kb.mp3,2353
+lv-7322,11,11 - Book V Chapters 1-5 (Text 287),https://archive.org/download/physics_1303_librivox/physics_11_aristotle_64kb.mp3,1454
+lv-7322,12,12 - Book V Chapters 6-9 (Text 319),https://archive.org/download/physics_1303_librivox/physics_12_aristotle_64kb.mp3,1596
+lv-7322,13,13 - Book VI Chapters 1-6 (Text 341),https://archive.org/download/physics_1303_librivox/physics_13_aristotle_64kb.mp3,2139
+lv-7322,14,14 - Book VI Chapters 7-16 (Text 368),https://archive.org/download/physics_1303_librivox/physics_14_aristotle_64kb.mp3,2530
+lv-7322,15,15 - Book VII Chapters 1-6 (Text 401),https://archive.org/download/physics_1303_librivox/physics_15_aristotle_64kb.mp3,2696
+lv-7322,16,16 - Book VIII Chapters 1-4 (Text 433),https://archive.org/download/physics_1303_librivox/physics_16_aristotle_64kb.mp3,2192
+lv-7322,17,17 - Book VIII Chapters 5-10 (Text 461),https://archive.org/download/physics_1303_librivox/physics_17_aristotle_64kb.mp3,2288
+lv-7322,18,18 - Book VIII Chapters 11-15 (Text 486),https://archive.org/download/physics_1303_librivox/physics_18_aristotle_64kb.mp3,2637
+lv-7414,1,00 - Preface,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_00_wesley_64kb.mp3,658
+lv-7414,2,01 - Salvation by Faith,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_01_wesley_64kb.mp3,1698
+lv-7414,3,02 - The Almost Christian,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_02_wesley_64kb.mp3,1349
+lv-7414,4,"03 - Awake, Thou That Sleepest",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_03_wesley_64kb.mp3,1563
+lv-7414,5,04 - Scriptural Christianity,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_04_wesley_64kb.mp3,2697
+lv-7414,6,05 - Justification by Faith,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_05_wesley_64kb.mp3,2435
+lv-7414,7,06 - The Righteousness of Faith,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_06_wesley_64kb.mp3,1816
+lv-7414,8,07 - The Way to the Kingdom,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_07_wesley_64kb.mp3,1711
+lv-7414,9,08 - The First Fruits of the Spirit,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_08_wesley_64kb.mp3,1938
+lv-7414,10,09 - The Spirit of Bondage and of Adoption,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_09_wesley_64kb.mp3,2546
+lv-7414,11,"10 - The Witness of the Spirit, Discourse I",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_10_wesley_64kb.mp3,2101
+lv-7414,12,"11 - The Witness of the Spirit, Discourse II",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_11_wesley_64kb.mp3,1884
+lv-7414,13,12 - The Witness of our own Spirit,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_12_wesley_64kb.mp3,1748
+lv-7414,14,13 - On Sin in Believers,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_13_wesley_64kb.mp3,2208
+lv-7414,15,14 - The Repentance of Believers,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_14_wesley_64kb.mp3,2232
+lv-7414,16,"15 - The Great Assize, i.e., The Last Judgment",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_15_wesley_64kb.mp3,2464
+lv-7414,17,16 - The Means of Grace,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_16_wesley_64kb.mp3,2685
+lv-7414,18,17 - The Circumcision of the Heart,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_17_wesley_64kb.mp3,1651
+lv-7414,19,18 - The Marks of the New Birth,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_18_wesley_64kb.mp3,1911
+lv-7414,20,19 - The Great Privilege of those that are Born of God,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_19_wesley_64kb.mp3,2048
+lv-7414,21,20 - The Lord our Righteousness,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_20_wesley_64kb.mp3,2103
+lv-7414,22,"21 - Upon our Lord’s Sermon on the Mount, Discourse I",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_21_wesley_64kb.mp3,2309
+lv-7414,23,"22 - Upon our Lord’s Sermon on the Mount, Discourse II",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_22_wesley_64kb.mp3,2681
+lv-7414,24,"23 - Upon our Lord’s Sermon on the Mount, Discourse III",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_23_wesley_64kb.mp3,2717
+lv-7414,25,"24 - Upon our Lord’s Sermon on the Mount, Discourse IV",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_24_wesley_64kb.mp3,2633
+lv-7414,26,"25 - Upon our Lord’s Sermon on the Mount, Discourse V",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_25_wesley_64kb.mp3,2933
+lv-7414,27,"26 - Upon our Lord’s Sermon on the Mount, Discourse VI",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_26_wesley_64kb.mp3,2779
+lv-7414,28,"27 - Upon our Lord’s Sermon on the Mount, Discourse VII",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_27_wesley_64kb.mp3,2818
+lv-7414,29,"28 - Upon our Lord’s Sermon on the Mount, Discourse VIII",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_28_wesley_64kb.mp3,2957
+lv-7414,30,"29 - Upon our Lord’s Sermon on the Mount, Discourse IX",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_29_wesley_64kb.mp3,3437
+lv-7414,31,"30 - Upon our Lord’s Sermon on the Mount, Discourse X",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_30_wesley_64kb.mp3,1805
+lv-7414,32,"31 - Upon our Lord’s Sermon on the Mount, Discourse XI",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_31_wesley_64kb.mp3,1428
+lv-7414,33,"32 - Upon our Lord’s Sermon on the Mount, Discourse XII",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_32_wesley_64kb.mp3,1860
+lv-7414,34,"33 - Upon our Lord’s Sermon on the Mount, Discourse XIII",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_33_wesley_64kb.mp3,1834
+lv-7414,35,"34 - The Original, Nature, Property, and Use of the Law",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_34_wesley_64kb.mp3,2040
+lv-7414,36,"35 - The Law Established through Faith, Discourse I",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_35_wesley_64kb.mp3,1735
+lv-7414,37,"36 - The Law Established through Faith, Discourse II ",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_36_wesley_64kb.mp3,1505
+lv-7414,38,37 - The Nature of Enthusiasm,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_37_wesley_64kb.mp3,2109
+lv-7414,39,38 - A Caution against Bigotry,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_38_wesley_64kb.mp3,2178
+lv-7414,40,39 - Catholic Spirit,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_39_wesley_64kb.mp3,2245
+lv-7414,41,"40 - Christian Perfection, Part 1",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_40_wesley_64kb.mp3,1826
+lv-7414,42,"41 - Christian Perfection, Part 2",https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_41_wesley_64kb.mp3,1919
+lv-7414,43,42 - Wandering Thoughts,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_42_wesley_64kb.mp3,1241
+lv-7414,44,43 - Satan’s Devices,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_43_wesley_64kb.mp3,1465
+lv-7414,45,44 - The Scripture Way of Salvation,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_44_wesley_64kb.mp3,1812
+lv-7414,46,45 - Original Sin,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_45_wesley_64kb.mp3,2007
+lv-7414,47,46 - The New Birth,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_46_wesley_64kb.mp3,2043
+lv-7414,48,47 - The Wilderness State,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_47_wesley_64kb.mp3,2776
+lv-7414,49,48 - Heaviness through Manifold Temptations,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_48_wesley_64kb.mp3,1939
+lv-7414,50,49 - Self-denial,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_49_wesley_64kb.mp3,1850
+lv-7414,51,50 - The Cure of Evil-speaking,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_50_wesley_64kb.mp3,2116
+lv-7414,52,51 - The Use of Money,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_51_wesley_64kb.mp3,1918
+lv-7414,53,52 - The Good Steward,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_52_wesley_64kb.mp3,2246
+lv-7414,54,53 - The Reformation of Manners,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_53_wesley_64kb.mp3,2666
+lv-7414,55,54 - On the Death of the Rev. Mr. George Whitefield,https://archive.org/download/sermonsfirstseries_1307_librivox/sermonsfirstseries_54_wesley_64kb.mp3,2428
+lv-7504,1,00 - Preface,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_00_murray_64kb.mp3,224
+lv-7504,2,01 - The Morning Hour,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_01_murray_64kb.mp3,529
+lv-7504,3,02 - The Door Shut - Alone with God,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_02_murray_64kb.mp3,328
+lv-7504,4,03 - The Open Door - The Open Reward,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_03_murray_64kb.mp3,385
+lv-7504,5,04 - Moses and the Word of God,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_04_murray_64kb.mp3,340
+lv-7504,6,"05 - Moses, the Man of Prayer",https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_05_murray_64kb.mp3,495
+lv-7504,7,"06 - Moses, the Man of God",https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_06_murray_64kb.mp3,474
+lv-7504,8,07 - The Power of God's Word,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_07_murray_64kb.mp3,335
+lv-7504,9,08 - The Seed Is the Word,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_08_murray_64kb.mp3,320
+lv-7504,10,09 - Doing and Knowing,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_09_murray_64kb.mp3,537
+lv-7504,11,10 - The Blessedness of the Doer,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_10_murray_64kb.mp3,469
+lv-7504,12,11 - Keeping Christ's Commandments,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_11_murray_64kb.mp3,462
+lv-7504,13,12 - Life and Knowledge,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_12_murray_64kb.mp3,286
+lv-7504,14,13 - The Heart and the Understanding,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_13_murray_64kb.mp3,407
+lv-7504,15,14 - God's Thoughts and Our Thoughts,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_14_murray_64kb.mp3,300
+lv-7504,16,15 - Meditation,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_15_murray_64kb.mp3,498
+lv-7504,17,16 - Revealed unto Babes,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_16_murray_64kb.mp3,461
+lv-7504,18,17 - Learning of Christ,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_17_murray_64kb.mp3,422
+lv-7504,19,18 - Teachableness,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_18_murray_64kb.mp3,434
+lv-7504,20,19 - The Life and the Light,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_19_murray_64kb.mp3,424
+lv-7504,21,20 - The Bible Student,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_20_murray_64kb.mp3,446
+lv-7504,22,21 - Who Art Thou?,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_21_murray_64kb.mp3,413
+lv-7504,23,22 - The Will of God,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_22_murray_64kb.mp3,391
+lv-7504,24,23 - Feeding on the Word,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_23_murray_64kb.mp3,383
+lv-7504,25,24 - Holidays,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_24_murray_64kb.mp3,382
+lv-7504,26,25 - The Inward and the Outward,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_25_murray_64kb.mp3,326
+lv-7504,27,26 - The Daily Renewal - Its Power,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_26_murray_64kb.mp3,373
+lv-7504,28,27 - The Daily Renewal - The Pattern,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_27_murray_64kb.mp3,373
+lv-7504,29,28 - The Daily Renewal - Its Cost,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_28_murray_64kb.mp3,376
+lv-7504,30,29 - Holiness - The Chief Aim of Bible Study,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_29_murray_64kb.mp3,430
+lv-7504,31,30 - Psalm 119 and Its Teaching,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_30_murray_64kb.mp3,374
+lv-7504,32,31 - The Holy Trinity,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_31_murray_64kb.mp3,503
+lv-7504,33,32 - In Christ,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_32_murray_64kb.mp3,408
+lv-7504,34,33 - Himself Alone,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_33_murray_64kb.mp3,429
+lv-7504,35,34 - Soul-Winning,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_34_murray_64kb.mp3,452
+lv-7504,36,35 - The Power of Intercession,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_35_murray_64kb.mp3,461
+lv-7504,37,36 - The Intercessor,https://archive.org/download/inner_chamber_inner_life_cs_librivox/innerchamberandtheinnerlife_36_murray_64kb.mp3,441
+lv-7628,1,01 - Chapters 01-12 (Text 01),https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_01_aristotle_64kb.mp3,1725
+lv-7628,2,02 - Chapters 13-21 (Text 20) ,https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_02_aristotle_64kb.mp3,1598
+lv-7628,3,03 - Chapters 22-31 (Text 39),https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_03_aristotle_64kb.mp3,1743
+lv-7628,4,04 - Chapters 32-41 (Text 61),https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_04_aristotle_64kb.mp3,1437
+lv-7628,5,05 - Chapters 42-54  (Text 77),https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_05_aristotle_64kb.mp3,1979
+lv-7628,6,06 - Chapters 55-63 (Text 100),https://archive.org/download/constitution_of_athens_ge_librivox/constitutionofathens_06_aristotle_64kb.mp3,1452
+lv-7640,1,Dedicatory Letter & Introduction,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_0_luther_64kb.mp3,430
+lv-7640,2,I: The Three Walls of the Romanists,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_1_luther_64kb.mp3,1625
+lv-7640,3,II: Of the Matters to be Considered in the Councils,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_2_luther_64kb.mp3,1917
+lv-7640,4,III: 27 Articles respecting the Reformation: 1-12,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_3_luther_64kb.mp3,1797
+lv-7640,5,III: 27 Articles respecting the Reformation: 13-19,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_4_luther_64kb.mp3,1645
+lv-7640,6,III: 27 Articles respecting the Reformation: 20-24,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_5_luther_64kb.mp3,1866
+lv-7640,7,III: 27 Articles respecting the Reformation: 25-27,https://archive.org/download/christian_nobility_1306_librivox/tothechristiannobility_6_luther_64kb.mp3,2236
+lv-7756,1,00 - Introduction and Preface,https://archive.org/download/waitingongod_cs_librivox/waitingongod_00_murray_64kb.mp3,529
+lv-7756,2,01 - First Day: The God of Our Salvation,https://archive.org/download/waitingongod_cs_librivox/waitingongod_01_murray_64kb.mp3,327
+lv-7756,3,02 - Second Day: The Keynote of Life,https://archive.org/download/waitingongod_cs_librivox/waitingongod_02_murray_64kb.mp3,333
+lv-7756,4,03 - Third Day: The True Place of the Creature,https://archive.org/download/waitingongod_cs_librivox/waitingongod_03_murray_64kb.mp3,310
+lv-7756,5,04 - Fourth Day: For Supplies,https://archive.org/download/waitingongod_cs_librivox/waitingongod_04_murray_64kb.mp3,302
+lv-7756,6,05 - Fifth Day: For Instruction,https://archive.org/download/waitingongod_cs_librivox/waitingongod_05_murray_64kb.mp3,299
+lv-7756,7,06 - Sixth Day: For All Saints,https://archive.org/download/waitingongod_cs_librivox/waitingongod_06_murray_64kb.mp3,337
+lv-7756,8,07 - Seventh Day: A Plea in Prayer,https://archive.org/download/waitingongod_cs_librivox/waitingongod_07_murray_64kb.mp3,369
+lv-7756,9,08 - Eighth Day: Strong and of Good Courage,https://archive.org/download/waitingongod_cs_librivox/waitingongod_08_murray_64kb.mp3,359
+lv-7756,10,09 - Ninth Day: With the Heart,https://archive.org/download/waitingongod_cs_librivox/waitingongod_09_murray_64kb.mp3,369
+lv-7756,11,10 - Tenth Day: In Humble Fear and Hope,https://archive.org/download/waitingongod_cs_librivox/waitingongod_10_murray_64kb.mp3,382
+lv-7756,12,11 - Eleventh Day: Patiently,https://archive.org/download/waitingongod_cs_librivox/waitingongod_11_murray_64kb.mp3,345
+lv-7756,13,12 - Twelfth Day: Keeping His Ways,https://archive.org/download/waitingongod_cs_librivox/waitingongod_12_murray_64kb.mp3,353
+lv-7756,14,13 - Thirteenth Day: For More than We Know,https://archive.org/download/waitingongod_cs_librivox/waitingongod_13_murray_64kb.mp3,344
+lv-7756,15,14 - Fourteenth Day: The Way to the New Song,https://archive.org/download/waitingongod_cs_librivox/waitingongod_14_murray_64kb.mp3,354
+lv-7756,16,15 - Fifteenth Day: For His Counsel,https://archive.org/download/waitingongod_cs_librivox/waitingongod_15_murray_64kb.mp3,341
+lv-7756,17,16 - Sixteenth Day: For His Light in the Heart,https://archive.org/download/waitingongod_cs_librivox/waitingongod_16_murray_64kb.mp3,418
+lv-7756,18,17 - Seventeenth Day: In Times of Darkness,https://archive.org/download/waitingongod_cs_librivox/waitingongod_17_murray_64kb.mp3,353
+lv-7756,19,18 - Eighteenth Day: To Reveal Himself,https://archive.org/download/waitingongod_cs_librivox/waitingongod_18_murray_64kb.mp3,311
+lv-7756,20,19 - Nineteenth Day: As a God of Judgment,https://archive.org/download/waitingongod_cs_librivox/waitingongod_19_murray_64kb.mp3,312
+lv-7756,21,20 - Twentieth Day: Who Waits on Us,https://archive.org/download/waitingongod_cs_librivox/waitingongod_20_murray_64kb.mp3,336
+lv-7756,22,21 - Twenty-first Day: The Almighty One,https://archive.org/download/waitingongod_cs_librivox/waitingongod_21_murray_64kb.mp3,310
+lv-7756,23,22 - Twenty-second Day: Its Certainty of Blessing,https://archive.org/download/waitingongod_cs_librivox/waitingongod_22_murray_64kb.mp3,366
+lv-7756,24,23 - Twenty-third Day: For Unlooked-for things,https://archive.org/download/waitingongod_cs_librivox/waitingongod_23_murray_64kb.mp3,323
+lv-7756,25,24 - Twenty-fourth Day: To Know His Goodness,https://archive.org/download/waitingongod_cs_librivox/waitingongod_24_murray_64kb.mp3,307
+lv-7756,26,25 - Twenty-fifth Day: Quietly,https://archive.org/download/waitingongod_cs_librivox/waitingongod_25_murray_64kb.mp3,329
+lv-7756,27,26 - Twenty-sixth Day: In Holy Expectancy,https://archive.org/download/waitingongod_cs_librivox/waitingongod_26_murray_64kb.mp3,320
+lv-7756,28,27 - Twenty-seventh Day: For Redemption,https://archive.org/download/waitingongod_cs_librivox/waitingongod_27_murray_64kb.mp3,385
+lv-7756,29,28 - Twenty-eighth Day: For the Coming of His Son,https://archive.org/download/waitingongod_cs_librivox/waitingongod_28_murray_64kb.mp3,410
+lv-7756,30,29 - Twenty-ninth Day: For the Promise of the Father,https://archive.org/download/waitingongod_cs_librivox/waitingongod_29_murray_64kb.mp3,360
+lv-7756,31,30 - Thirtieth Day: Continually,https://archive.org/download/waitingongod_cs_librivox/waitingongod_30_murray_64kb.mp3,493
+lv-7756,32,31 - Thirty-first Day: Only,https://archive.org/download/waitingongod_cs_librivox/waitingongod_31_murray_64kb.mp3,598
+lv-7829,1,Chapter 1 Despondency and consolation ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_01_macdonald_64kb.mp3,1571
+lv-7829,2,Chapter 2 My first Sunday at Marshmallows,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_02_macdonald_64kb.mp3,619
+lv-7829,3,Chapter 3 My first Monday at Marshmallows,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_03_macdonald_64kb.mp3,1170
+lv-7829,4,Chapter 4 The coffin ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_04_macdonald_64kb.mp3,1208
+lv-7829,5,Chapter 5 Visitors from the hall ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_05_macdonald_64kb.mp3,1270
+lv-7829,6,Chapter 6 Oldcastle hall ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_06_macdonald_64kb.mp3,2124
+lv-7829,7,Chapter 7 part 1 The Bishops basin ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_07_macdonald_64kb.mp3,1559
+lv-7829,8,Chapter 7 part 2 The Bishops basin ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_08_macdonald_64kb.mp3,2245
+lv-7829,9,Chapter 8 What I Preached ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_09_macdonald_64kb.mp3,759
+lv-7829,10,Chapter 9 part 1 The organist ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_10_macdonald_64kb.mp3,1342
+lv-7829,11,Chapter 9 part 2 The organist ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_11_macdonald_64kb.mp3,1923
+lv-7829,12,Chapter 10 My Christmas party ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_12_macdonald_64kb.mp3,1687
+lv-7829,13,Chapter 11 part 1 The sermon on God and mammon ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_13_macdonald_64kb.mp3,2396
+lv-7829,14,Chapter 11 part 2 The sermon on God and mammon,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_14_macdonald_64kb.mp3,2589
+lv-7829,15,Chapter 12 The Avenue ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_15_macdonald_64kb.mp3,1080
+lv-7829,16,Chapter 13 part 1 Young Weir ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_16_macdonald_64kb.mp3,2224
+lv-7829,17,Chapter 13 part 2 Young Weir ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_17_macdonald_64kb.mp3,1938
+lv-7829,18,Chapter 14 My pupil ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_18_macdonald_64kb.mp3,1402
+lv-7829,19,Chapter 15 Dr. Duncan's Story ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_19_macdonald_64kb.mp3,2501
+lv-7829,20,Chapter 16 The organ ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_20_macdonald_64kb.mp3,504
+lv-7829,21,Chapter 17 The church-rate ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_21_macdonald_64kb.mp3,1356
+lv-7829,22,Chapter 18 Judy's news ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_22_macdonald_64kb.mp3,776
+lv-7829,23,Chapter 19 the Invalid ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_23_macdonald_64kb.mp3,1421
+lv-7829,24,Chapter 20 Mood and Will ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_24_macdonald_64kb.mp3,1487
+lv-7829,25,Chapter 21 The devil in Thomas Weir ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_25_macdonald_64kb.mp3,600
+lv-7829,26,Chapter 22 The Devil in Catherine Weir ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_26_macdonald_64kb.mp3,1464
+lv-7829,27,Chapter 23 The devil in the Vicar,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_27_macdonald_64kb.mp3,1206
+lv-7829,28,Chapter 24 An angel unawares ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_28_macdonald_64kb.mp3,1020
+lv-7829,29,Chapter 25 Two parishioners ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_29_macdonald_64kb.mp3,1295
+lv-7829,30,Chapter 26 Satan cast out ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_30_macdonald_64kb.mp3,1496
+lv-7829,31,Chapter 27 The man and child ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_31_macdonald_64kb.mp3,1243
+lv-7829,32,Chapter 28 Old Mrs. Tomkins ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_32_macdonald_64kb.mp3,1861
+lv-7829,33,Chapter 29 Calm and storm ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_33_macdonald_64kb.mp3,1126
+lv-7829,34,Chapter 30 A sermon to myself ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_34_macdonald_64kb.mp3,1915
+lv-7829,35,Chapter 31 A council of friends ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_35_macdonald_64kb.mp3,1136
+lv-7829,36,Chapter 32 The next thing ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_36_macdonald_64kb.mp3,1120
+lv-7829,37,Chapter 33 Old Rogers's Thanksgiving ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_37_macdonald_64kb.mp3,895
+lv-7829,38,Chapter 34 Tom's story ,https://archive.org/download/annalsquietneighbourhood_1402_librivox/annalsofaquietneighbourhood_38_macdonald_64kb.mp3,1993
+lv-7854,1,01 - Book I Chapters 1-8,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_01_aristotle_64kb.mp3,1778
+lv-7854,2,02 - Book II Chapters 1-6,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_02_aristotle_64kb.mp3,1888
+lv-7854,3,03 - Book II Chapters 7-11,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_03_aristotle_64kb.mp3,2157
+lv-7854,4,04 - Book III Chapters 1-7,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_04_aristotle_64kb.mp3,2534
+lv-7854,5,05 - Book VII Chapters 1-5,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_05_aristotle_64kb.mp3,2306
+lv-7854,6,06 - Book VII Chapters 6-11,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_06_aristotle_64kb.mp3,1908
+lv-7854,7,07 - Book VII Chapters 12-15,https://archive.org/download/eudemianethics_1307_librivox/eudemianethics_07_aristotle_64kb.mp3,2240
+lv-7960,1,"Homily 15, Part 1 - MT 5:1-12: On the Beatitudes",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_01_chrysostom_64kb.mp3,2282
+lv-7960,2,"Homily 15, Part 2 - MT 5:13-16: On the Salt of the Earth and the Light of the World",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_02_chrysostom_64kb.mp3,2393
+lv-7960,3,"Homily 16, Part 1 - MT 5:17-20: On Christ, the Fulfillment of the Law",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_03_chrysostom_64kb.mp3,1937
+lv-7960,4,"Homily 16, Part 2 - MT 5:21-26: On Anger and Reconciliation",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_04_chrysostom_64kb.mp3,3036
+lv-7960,5,Homily 17 - MT 5:27-37: On Integrity,https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_05_chrysostom_64kb.mp3,3010
+lv-7960,6,Homily 18 - MT 5:38-48: On Love and Perfection,https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_06_chrysostom_64kb.mp3,2396
+lv-7960,7,"Homily 19, Part 1 - MT 6:1-8: On Practicing Righteousness Secretly",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_07_chrysostom_64kb.mp3,1359
+lv-7960,8,"Homily 19, Part 2 - MT 6:9-15: On the Lord's Prayer",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_08_chrysostom_64kb.mp3,2532
+lv-7960,9,Homily 20 - MT 6:16-23: On Treasures in Heaven,https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_09_chrysostom_64kb.mp3,2272
+lv-7960,10,Homily 21 - MT 6:24-27: On Worrying,https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_10_chrysostom_64kb.mp3,1477
+lv-7960,11,"Homily 22 - MT 6:28-34: On Worrying, continued",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_11_chrysostom_64kb.mp3,2326
+lv-7960,12,"Homily 23, Part 1 - MT 7:1-12: On Judging Others; On Seeking",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_12_chrysostom_64kb.mp3,1889
+lv-7960,13,"Homily 23, Part 2 - MT 7:13-20: On the Narrow Gate; On False Prophets",https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_13_chrysostom_64kb.mp3,1898
+lv-7960,14,Homily 24 - MT 7:21-27: On Putting These Teachings into Practice,https://archive.org/download/sermon_mount_commentary_1310_librivox/sermononthemount_14_chrysostom_64kb.mp3,1405
+lv-7987,1,1 - Prolog and Sections 1 to 15,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_01_64kb.mp3,1849
+lv-7987,2,2 - Sections 16 to 29,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_02_64kb.mp3,1483
+lv-7987,3,3 - Sections 30 to 43,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_03_64kb.mp3,1276
+lv-7987,4,4 - Sections 44 to 56,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_04_64kb.mp3,1263
+lv-7987,5,5 - Sections 57 to 67,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_05_64kb.mp3,1031
+lv-7987,6,6 - Sections 68 to 82,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_06_64kb.mp3,1149
+lv-7987,7,7 - Sections 83 to 94 ,https://archive.org/download/lifeofantony_1308_librivox/lifeofantony_07_64kb.mp3,1263
+lv-7992,1,Preface,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_00_ryle_64kb.mp3,653
+lv-7992,2,Luke 1:1-4,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_01_ryle_64kb.mp3,809
+lv-7992,3,Luke 1:5-12,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_02_ryle_64kb.mp3,718
+lv-7992,4,Luke 1:13-17,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_03_ryle_64kb.mp3,599
+lv-7992,5,Luke 1:18-25,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_04_ryle_64kb.mp3,515
+lv-7992,6,Luke 1:26-33,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_05_ryle_64kb.mp3,709
+lv-7992,7,Luke 1:34-38,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_06_ryle_64kb.mp3,511
+lv-7992,8,Luke 1:39-45,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_07_ryle_64kb.mp3,444
+lv-7992,9,Luke 1:46-56,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_08_ryle_64kb.mp3,707
+lv-7992,10,Luke 1:57-66,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_09_ryle_64kb.mp3,602
+lv-7992,11,Luke 1:67-80,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_10_ryle_64kb.mp3,761
+lv-7992,12,Luke 2:1-7,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_11_ryle_64kb.mp3,965
+lv-7992,13,Luke 2:8-20,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_12_ryle_64kb.mp3,881
+lv-7992,14,Luke 2:21-24,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_13_ryle_64kb.mp3,610
+lv-7992,15,Luke 2:25-35,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_14_ryle_64kb.mp3,940
+lv-7992,16,Luke 2:36-40,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_15_ryle_64kb.mp3,809
+lv-7992,17,Luke 2:41-52,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_16_ryle_64kb.mp3,786
+lv-7992,18,Luke 3:1-6,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_17_ryle_64kb.mp3,710
+lv-7992,19,Luke 3:7-14,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_18_ryle_64kb.mp3,894
+lv-7992,20,Luke 3:15-20,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_19_ryle_64kb.mp3,792
+lv-7992,21,Luke 3:21-38,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_20_ryle_64kb.mp3,1198
+lv-7992,22,Luke 4:1-13,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_21_ryle_64kb.mp3,1256
+lv-7992,23,Luke 4:14-22,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_22_ryle_64kb.mp3,667
+lv-7992,24,Luke 4:22-32,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_23_ryle_64kb.mp3,676
+lv-7992,25,Luke 4:33-44,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_24_ryle_64kb.mp3,821
+lv-7992,26,Luke 5:1-11,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_25_ryle_64kb.mp3,771
+lv-7992,27,Luke 5:12-16,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_26_ryle_64kb.mp3,778
+lv-7992,28,Luke 5:17-26,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_27_ryle_64kb.mp3,820
+lv-7992,29,Luke 5:27-32,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_28_ryle_64kb.mp3,821
+lv-7992,30,Luke 5:33-39,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_29_ryle_64kb.mp3,880
+lv-7992,31,Luke 6:1-5,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_30_ryle_64kb.mp3,772
+lv-7992,32,Luke 6:6-11,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_31_ryle_64kb.mp3,610
+lv-7992,33,Luke 6:12-19,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_32_ryle_64kb.mp3,999
+lv-7992,34,Luke 6:20-26,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_33_ryle_64kb.mp3,831
+lv-7992,35,Luke 6:27-38,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_34_ryle_64kb.mp3,1052
+lv-7992,36,Luke 6:39-45,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_35_ryle_64kb.mp3,828
+lv-7992,37,Luke 6:46-49,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_36_ryle_64kb.mp3,750
+lv-7992,38,Luke 7:1-10,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_37_ryle_64kb.mp3,1221
+lv-7992,39,Luke 7:11-17,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_38_ryle_64kb.mp3,1008
+lv-7992,40,Luke 7:18-23,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_39_ryle_64kb.mp3,941
+lv-7992,41,Luke 7:24-30,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_40_ryle_64kb.mp3,1121
+lv-7992,42,Luke 7:31-35,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_41_ryle_64kb.mp3,798
+lv-7992,43,Luke 7:36-50,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_42_ryle_64kb.mp3,1461
+lv-7992,44,Luke 8:1-3,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_43_ryle_64kb.mp3,788
+lv-7992,45,Luke 8:4-15,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_44_ryle_64kb.mp3,1070
+lv-7992,46,Luke 8:16-21,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_45_ryle_64kb.mp3,791
+lv-7992,47,Luke 8:22-25,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_46_ryle_64kb.mp3,640
+lv-7992,48,Luke 8:26-36,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_47_ryle_64kb.mp3,1083
+lv-7992,49,Luke 8:37-40,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_48_ryle_64kb.mp3,764
+lv-7992,50,Luke 8:41-48,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_49_ryle_64kb.mp3,825
+lv-7992,51,Luke 8:49-56,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_50_ryle_64kb.mp3,895
+lv-7992,52,Luke 9:1-6,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_51_ryle_64kb.mp3,668
+lv-7992,53,Luke 9:7-11,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_52_ryle_64kb.mp3,629
+lv-7992,54,Luke 9:12-17,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_53_ryle_64kb.mp3,603
+lv-7992,55,Luke 9:18-22,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_54_ryle_64kb.mp3,676
+lv-7992,56,Luke 9:23-27,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_55_ryle_64kb.mp3,721
+lv-7992,57,Luke 9:28-36,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_56_ryle_64kb.mp3,1084
+lv-7992,58,Luke 9:37-45,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_57_ryle_64kb.mp3,765
+lv-7992,59,Luke 9:46-50,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_58_ryle_64kb.mp3,731
+lv-7992,60,Luke 9:51-56,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_59_ryle_64kb.mp3,920
+lv-7992,61,Luke 9:57-62,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_60_ryle_64kb.mp3,930
+lv-7992,62,Luke 10:1-7,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_61_ryle_64kb.mp3,1126
+lv-7992,63,Luke 10:8-16,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_62_ryle_64kb.mp3,843
+lv-7992,64,Luke 10:17-20,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_63_ryle_64kb.mp3,765
+lv-7992,65,Luke 10:21-24,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_64_ryle_64kb.mp3,857
+lv-7992,66,Luke 10:25-28,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_65_ryle_64kb.mp3,690
+lv-7992,67,Luke 10:29-37,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_66_ryle_64kb.mp3,1295
+lv-7992,68,Luke 10:28-42,https://archive.org/download/expositorythoughtslukevol1_1311_librivox/expositorythoughtsluke1_67_ryle_64kb.mp3,985
+lv-8044,1,Book I Chapters 1-11 (PDF 43),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_01_aristotle_64kb.mp3,2372
+lv-8044,2,Book I Chapters 12-32 (PDF 60),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_02_aristotle_64kb.mp3,2255
+lv-8044,3,Book I Chapters 33-34 (PDF 76),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_03_aristotle_64kb.mp3,2158
+lv-8044,4,Book II Chapters 1-6 (PDF 92),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_04_aristotle_64kb.mp3,2229
+lv-8044,5,Book II Chapters 7-10 (PDF 107),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_05_aristotle_64kb.mp3,1641
+lv-8044,6,Book II Chapters 11-17 (PDF 119),https://archive.org/download/magna_moralia_1308_librivox/magna_moralia_06_aristotle_64kb.mp3,2094
+lv-8104,1,Preface,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_00_spurgeon_64kb.mp3,350
+lv-8104,2,Psalm 53,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_01_spurgeon_64kb.mp3,916
+lv-8104,3,Psalm 54,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_02_spurgeon_64kb.mp3,849
+lv-8104,4,Psalm 55,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_03_spurgeon_64kb.mp3,2172
+lv-8104,5,Psalm 56,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_04_spurgeon_64kb.mp3,1350
+lv-8104,6,Psalm 57,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_05_spurgeon_64kb.mp3,1140
+lv-8104,7,Psalm 58,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_06_spurgeon_64kb.mp3,1023
+lv-8104,8,Psalm 59,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_07_spurgeon_64kb.mp3,1824
+lv-8104,9,Psalm 60,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_08_spurgeon_64kb.mp3,1563
+lv-8104,10,Psalm 61,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_09_spurgeon_64kb.mp3,1046
+lv-8104,11,Psalm 62,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_10_spurgeon_64kb.mp3,1626
+lv-8104,12,Psalm 63,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_11_spurgeon_64kb.mp3,1309
+lv-8104,13,Psalm 64,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_12_spurgeon_64kb.mp3,928
+lv-8104,14,Psalm 65,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_13_spurgeon_64kb.mp3,1808
+lv-8104,15,Psalm 66,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_14_spurgeon_64kb.mp3,2006
+lv-8104,16,Psalm 67,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_15_spurgeon_64kb.mp3,782
+lv-8104,17,Psalm 68 part 1,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_16_spurgeon_64kb.mp3,2251
+lv-8104,18,Psalm 68 part 2,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_17_spurgeon_64kb.mp3,1642
+lv-8104,19,Psalm 69 part 1,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_18_spurgeon_64kb.mp3,2082
+lv-8104,20,Psalm 69 part 2,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_19_spurgeon_64kb.mp3,1487
+lv-8104,21,Psalm 70,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_20_spurgeon_64kb.mp3,490
+lv-8104,22,Psalm 71,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_21_spurgeon_64kb.mp3,2098
+lv-8104,23,Psalm 72,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_22_spurgeon_64kb.mp3,1885
+lv-8104,24,Psalm 73,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_23_spurgeon_64kb.mp3,2400
+lv-8104,25,Psalm 74,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_24_spurgeon_64kb.mp3,2031
+lv-8104,26,Psalm 75,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_25_spurgeon_64kb.mp3,864
+lv-8104,27,Psalm 76,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_26_spurgeon_64kb.mp3,851
+lv-8104,28,Psalm 77,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_27_spurgeon_64kb.mp3,1542
+lv-8104,29,Psalm 78 part 1,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_28_spurgeon_64kb.mp3,2987
+lv-8104,30,Psalm 78 part 2,https://archive.org/download/treasuryofdavidvol3_1608_librivox/treasuryofdavid3_29_spurgeon_64kb.mp3,2051
+lv-8152,1,Introduction,https://archive.org/download/workingforgod_1309_librivox/workingforgod_00_murray_64kb.mp3,200
+lv-8152,2,"Waiting and Working - Isa 40:31, 64:4",https://archive.org/download/workingforgod_1309_librivox/workingforgod_01_murray_64kb.mp3,422
+lv-8152,3,"Good Works the Light of the World - Matt 5:14,16",https://archive.org/download/workingforgod_1309_librivox/workingforgod_02_murray_64kb.mp3,440
+lv-8152,4,"Son, go Work - Matt 21:28",https://archive.org/download/workingforgod_1309_librivox/workingforgod_03_murray_64kb.mp3,448
+lv-8152,5,To Each one his Work - Mark 13:34,https://archive.org/download/workingforgod_1309_librivox/workingforgod_04_murray_64kb.mp3,449
+lv-8152,6,To Each one according to his Ability - Matt 25:14,https://archive.org/download/workingforgod_1309_librivox/workingforgod_05_murray_64kb.mp3,458
+lv-8152,7,"Life and Work - John 5:34, 9:4, 17:4",https://archive.org/download/workingforgod_1309_librivox/workingforgod_06_murray_64kb.mp3,451
+lv-8152,8,"The Father abiding in Me doeth the Work - John 5:17-20, 14:10",https://archive.org/download/workingforgod_1309_librivox/workingforgod_07_murray_64kb.mp3,450
+lv-8152,9,Greater Works - John 14:12-14,https://archive.org/download/workingforgod_1309_librivox/workingforgod_08_murray_64kb.mp3,436
+lv-8152,10,Created in Christ Jesus for Good Works - Eph 2:10,https://archive.org/download/workingforgod_1309_librivox/workingforgod_09_murray_64kb.mp3,449
+lv-8152,11,"Work, for it is God which worketh in you - Phil 2:12,13",https://archive.org/download/workingforgod_1309_librivox/workingforgod_10_murray_64kb.mp3,437
+lv-8152,12,"Faith working by Love - Gal 5:6,13",https://archive.org/download/workingforgod_1309_librivox/workingforgod_11_murray_64kb.mp3,472
+lv-8152,13,Bearing Fruit in every Good Work - Col 1:10,https://archive.org/download/workingforgod_1309_librivox/workingforgod_12_murray_64kb.mp3,434
+lv-8152,14,Always abounding in the Work of the Lord - 1 Cor 15:58,https://archive.org/download/workingforgod_1309_librivox/workingforgod_13_murray_64kb.mp3,445
+lv-8152,15,Abounding Grace for Abounding Work - 2 Cor 9:8,https://archive.org/download/workingforgod_1309_librivox/workingforgod_14_murray_64kb.mp3,417
+lv-8152,16,"The Work of Ministering - Eph 4:11,12",https://archive.org/download/workingforgod_1309_librivox/workingforgod_15_murray_64kb.mp3,430
+lv-8152,17,"According to the Working of each several Part - Eph 4:15,16",https://archive.org/download/workingforgod_1309_librivox/workingforgod_16_murray_64kb.mp3,352
+lv-8152,18,"Women adorned with Good Works - 1 Tim 2:10, 5:9,10",https://archive.org/download/workingforgod_1309_librivox/workingforgod_17_murray_64kb.mp3,409
+lv-8152,19,Rich in Good Works - 1 Tim 6:18,https://archive.org/download/workingforgod_1309_librivox/workingforgod_18_murray_64kb.mp3,426
+lv-8152,20,Prepared unto every Good Work - 2 Tim 2:21,https://archive.org/download/workingforgod_1309_librivox/workingforgod_19_murray_64kb.mp3,369
+lv-8152,21,"Furnished completely unto every Good Work - 2 Tim 3:16,17, 2:15",https://archive.org/download/workingforgod_1309_librivox/workingforgod_20_murray_64kb.mp3,434
+lv-8152,22,Zealous of Good Works - Tit 2:14,https://archive.org/download/workingforgod_1309_librivox/workingforgod_21_murray_64kb.mp3,355
+lv-8152,23,Ready to every Good Work - Tit 3:1,https://archive.org/download/workingforgod_1309_librivox/workingforgod_22_murray_64kb.mp3,436
+lv-8152,24,Careful to maintain Good Works - Tit 3:14,https://archive.org/download/workingforgod_1309_librivox/workingforgod_23_murray_64kb.mp3,416
+lv-8152,25,As HIs Fellow-Workers - 1 Cor 3:9; 2 Cor 6:1,https://archive.org/download/workingforgod_1309_librivox/workingforgod_24_murray_64kb.mp3,449
+lv-8152,26,According to the Working of His Power - Col 1:29; Eph 3:7,https://archive.org/download/workingforgod_1309_librivox/workingforgod_25_murray_64kb.mp3,430
+lv-8152,27,"Labouring more abundantly - 1 Cor 15:10; 2 Cor 12:9,11",https://archive.org/download/workingforgod_1309_librivox/workingforgod_26_murray_64kb.mp3,436
+lv-8152,28,"A Doer that worketh shall be blessed in Doing - Jas 1:22,25",https://archive.org/download/workingforgod_1309_librivox/workingforgod_27_murray_64kb.mp3,362
+lv-8152,29,The Work of Soul-Saving - Jas 5:19,https://archive.org/download/workingforgod_1309_librivox/workingforgod_28_murray_64kb.mp3,434
+lv-8152,30,Praying and Working - 1 John 5:16,https://archive.org/download/workingforgod_1309_librivox/workingforgod_29_murray_64kb.mp3,418
+lv-8152,31,I know thy Works - Rev 2:3,https://archive.org/download/workingforgod_1309_librivox/workingforgod_30_murray_64kb.mp3,455
+lv-8152,32,That God may be Glorified - 1 Pet 4:11,https://archive.org/download/workingforgod_1309_librivox/workingforgod_31_murray_64kb.mp3,434
+lv-8255,1,Preface,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_00_murray_64kb.mp3,351
+lv-8255,2,God's Call to Holiness,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_01_murray_64kb.mp3,948
+lv-8255,3,God's Provision for Holiness,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_02_murray_64kb.mp3,1024
+lv-8255,4,Holiness and Creation,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_03_murray_64kb.mp3,888
+lv-8255,5,Holiness and Revelation,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_04_murray_64kb.mp3,1171
+lv-8255,6,Holiness and Redemption,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_05_murray_64kb.mp3,965
+lv-8255,7,Holiness and Glory,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_06_murray_64kb.mp3,936
+lv-8255,8,Holiness and Obedience,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_07_murray_64kb.mp3,1051
+lv-8255,9,Holiness and Indwelling,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_08_murray_64kb.mp3,912
+lv-8255,10,Holiness and Mediation,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_09_murray_64kb.mp3,874
+lv-8255,11,Holiness and Separation,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_10_murray_64kb.mp3,1055
+lv-8255,12,The Holy One of Israel,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_11_murray_64kb.mp3,983
+lv-8255,13,The Thrice Holy One,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_12_murray_64kb.mp3,1107
+lv-8255,14,Holiness and Humility,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_13_murray_64kb.mp3,925
+lv-8255,15,The Holy One of God,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_14_murray_64kb.mp3,879
+lv-8255,16,The Holy Spirit,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_15_murray_64kb.mp3,964
+lv-8255,17,Holiness and Truth,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_16_murray_64kb.mp3,931
+lv-8255,18,Holiness and Crucifixion,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_17_murray_64kb.mp3,934
+lv-8255,19,Holiness and Faith,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_18_murray_64kb.mp3,992
+lv-8255,20,Holiness and Resurrection,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_19_murray_64kb.mp3,954
+lv-8255,21,Holiness and Liberty,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_20_murray_64kb.mp3,979
+lv-8255,22,Holiness and Happiness,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_21_murray_64kb.mp3,998
+lv-8255,23,In Christ our Sanctification,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_22_murray_64kb.mp3,912
+lv-8255,24,Holiness and the Body,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_23_murray_64kb.mp3,975
+lv-8255,25,Holiness and Cleansing,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_24_murray_64kb.mp3,955
+lv-8255,26,Holiness and Blamelessness,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_25_murray_64kb.mp3,945
+lv-8255,27,Holiness and the Will of God,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_26_murray_64kb.mp3,884
+lv-8255,28,Holiness and Service,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_27_murray_64kb.mp3,941
+lv-8255,29,The Way into the Holiest,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_28_murray_64kb.mp3,1138
+lv-8255,30,Holiness and Chastisement,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_29_murray_64kb.mp3,1029
+lv-8255,31,The Unction from the Holy One,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_30_murray_64kb.mp3,1003
+lv-8255,32,Holiness and Heaven,https://archive.org/download/holy_in_christ_1311_librivox/holyinchrist_31_murray_64kb.mp3,1050
+lv-8284,1,"Preface / ""They Went Up Into An Upper Room""",https://archive.org/download/upperroom_1407_librivox/upperroom_01_ryle_64kb.mp3,1712
+lv-8284,2,"""Luke, The Beloved Physician""",https://archive.org/download/upperroom_1407_librivox/upperroom_02_ryle_64kb.mp3,1144
+lv-8284,3,Simplicity In Preaching,https://archive.org/download/upperroom_1407_librivox/upperroom_03_ryle_64kb.mp3,2386
+lv-8284,4,Foundation Truths,https://archive.org/download/upperroom_1407_librivox/upperroom_04_ryle_64kb.mp3,1941
+lv-8284,5,The Good Way,https://archive.org/download/upperroom_1407_librivox/upperroom_05_ryle_64kb.mp3,2617
+lv-8284,6,"""One Blood""",https://archive.org/download/upperroom_1407_librivox/upperroom_06_ryle_64kb.mp3,2057
+lv-8284,7,"""Let Any Man Come""",https://archive.org/download/upperroom_1407_librivox/upperroom_07_ryle_64kb.mp3,3286
+lv-8284,8,Victory,https://archive.org/download/upperroom_1407_librivox/upperroom_08_ryle_64kb.mp3,2304
+lv-8284,9,Athens,https://archive.org/download/upperroom_1407_librivox/upperroom_09_ryle_64kb.mp3,2745
+lv-8284,10,Portraits,https://archive.org/download/upperroom_1407_librivox/upperroom_10_ryle_64kb.mp3,1791
+lv-8284,11,"""To Whom?""",https://archive.org/download/upperroom_1407_librivox/upperroom_11_ryle_64kb.mp3,1881
+lv-8284,12,Our Profession,https://archive.org/download/upperroom_1407_librivox/upperroom_12_ryle_64kb.mp3,3067
+lv-8284,13,Many,https://archive.org/download/upperroom_1407_librivox/upperroom_13_ryle_64kb.mp3,2631
+lv-8284,14,Without Clouds,https://archive.org/download/upperroom_1407_librivox/upperroom_14_ryle_64kb.mp3,1574
+lv-8284,15,The Lord's Garden,https://archive.org/download/upperroom_1407_librivox/upperroom_15_ryle_64kb.mp3,1695
+lv-8284,16,The Duties Of Parents,https://archive.org/download/upperroom_1407_librivox/upperroom_16_ryle_64kb.mp3,4569
+lv-8284,17,The Rights And Duties Of Lay Churchmen,https://archive.org/download/upperroom_1407_librivox/upperroom_17_ryle_64kb.mp3,3589
+lv-8284,18,Questions About Regeneration,https://archive.org/download/upperroom_1407_librivox/upperroom_18_ryle_64kb.mp3,2010
+lv-8284,19,"Thoughts For Young Men, Part 1",https://archive.org/download/upperroom_1407_librivox/upperroom_19_ryle_64kb.mp3,3765
+lv-8284,20,"Thoughts For Young Men, Part 2",https://archive.org/download/upperroom_1407_librivox/upperroom_20_ryle_64kb.mp3,4179
+lv-8284,21,Questions About The Lord's Supper,https://archive.org/download/upperroom_1407_librivox/upperroom_21_ryle_64kb.mp3,3823
+lv-8284,22,"""For Kings""",https://archive.org/download/upperroom_1407_librivox/upperroom_22_ryle_64kb.mp3,1604
+lv-8307,1,Luke 11:1-4,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_01_ryle_64kb.mp3,1228
+lv-8307,2,Luke 11:5-13,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_02_ryle_64kb.mp3,925
+lv-8307,3,Luke 11:14-20,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_03_ryle_64kb.mp3,803
+lv-8307,4,Luke 11:21-26,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_04_ryle_64kb.mp3,1255
+lv-8307,5,Luke 11:27-32,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_05_ryle_64kb.mp3,952
+lv-8307,6,Luke 11:33-36,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_06_ryle_64kb.mp3,748
+lv-8307,7,Luke 11:37-44,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_07_ryle_64kb.mp3,1201
+lv-8307,8,Luke 11:45-54,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_08_ryle_64kb.mp3,1082
+lv-8307,9,Luke 12:1-7,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_09_ryle_64kb.mp3,987
+lv-8307,10,Luke 12:8-12,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_10_ryle_64kb.mp3,963
+lv-8307,11,Luke 12:13-21,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_11_ryle_64kb.mp3,963
+lv-8307,12,Luke 12:22-31,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_12_ryle_64kb.mp3,881
+lv-8307,13,Luke 12:32-40,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_13_ryle_64kb.mp3,897
+lv-8307,14,Luke 12:41-48,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_14_ryle_64kb.mp3,741
+lv-8307,15,Luke 12:49-53,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_15_ryle_64kb.mp3,944
+lv-8307,16,Luke 12:54-59,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_16_ryle_64kb.mp3,830
+lv-8307,17,Luke 13:1-5,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_17_ryle_64kb.mp3,670
+lv-8307,18,Luke 13:6-9,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_18_ryle_64kb.mp3,802
+lv-8307,19,Luke 13:10-17,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_19_ryle_64kb.mp3,743
+lv-8307,20,Luke 13:18-21,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_20_ryle_64kb.mp3,816
+lv-8307,21,Luke 13:22-30,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_21_ryle_64kb.mp3,1092
+lv-8307,22,Luke 13:31-35,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_22_ryle_64kb.mp3,1268
+lv-8307,23,Luke 14:1-6,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_23_ryle_64kb.mp3,763
+lv-8307,24,Luke 14:7-14,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_24_ryle_64kb.mp3,1045
+lv-8307,25,Luke 14:15-24,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_25_ryle_64kb.mp3,1022
+lv-8307,26,Luke 14:25-35,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_26_ryle_64kb.mp3,1027
+lv-8307,27,Luke 15:1-10,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_27_ryle_64kb.mp3,1084
+lv-8307,28,Luke 15:11-24,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_28_ryle_64kb.mp3,1346
+lv-8307,29,Luke 15:25-32,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_29_ryle_64kb.mp3,875
+lv-8307,30,Luke 16:1-12,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_30_ryle_64kb.mp3,1440
+lv-8307,31,Luke 16:13-18,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_31_ryle_64kb.mp3,848
+lv-8307,32,Luke 16:19-31,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_32_ryle_64kb.mp3,1235
+lv-8307,33,Luke 17:1-4,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_33_ryle_64kb.mp3,763
+lv-8307,34,Luke 17:5-10,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_34_ryle_64kb.mp3,828
+lv-8307,35,Luke 17:11-19,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_35_ryle_64kb.mp3,777
+lv-8307,36,Luke 17:20-25,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_36_ryle_64kb.mp3,910
+lv-8307,37,Luke 17:26-37,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_37_ryle_64kb.mp3,1209
+lv-8307,38,Luke 18:1-8,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_38_ryle_64kb.mp3,965
+lv-8307,39,Luke 18:9-14,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_39_ryle_64kb.mp3,824
+lv-8307,40,Luke 18:15-17,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_40_ryle_64kb.mp3,612
+lv-8307,41,Luke 18:18-27,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_41_ryle_64kb.mp3,996
+lv-8307,42,Luke 18:28-34,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_42_ryle_64kb.mp3,901
+lv-8307,43,Luke 18:35-43,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_43_ryle_64kb.mp3,905
+lv-8307,44,Luke 19:1-10,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_44_ryle_64kb.mp3,1213
+lv-8307,45,Luke 19:11-27,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_45_ryle_64kb.mp3,1423
+lv-8307,46,Luke 19:28-40,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_46_ryle_64kb.mp3,874
+lv-8307,47,Luke 19:41-48,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_47_ryle_64kb.mp3,827
+lv-8307,48,Luke 20:1-8,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_48_ryle_64kb.mp3,679
+lv-8307,49,Luke 20:9-19,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_49_ryle_64kb.mp3,895
+lv-8307,50,Luke 20:20-25,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_50_ryle_64kb.mp3,783
+lv-8307,51,Luke 20:26-40,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_51_ryle_64kb.mp3,973
+lv-8307,52,Luke 20:41-47,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_52_ryle_64kb.mp3,821
+lv-8307,53,Luke 21:1-4,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_53_ryle_64kb.mp3,737
+lv-8307,54,Luke 21:5-9,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_54_ryle_64kb.mp3,679
+lv-8307,55,Luke 21:10-19,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_55_ryle_64kb.mp3,977
+lv-8307,56,Luke 21:20-24,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_56_ryle_64kb.mp3,920
+lv-8307,57,Luke 21:25-33,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_57_ryle_64kb.mp3,1125
+lv-8307,58,Luke 21:34-38,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_58_ryle_64kb.mp3,677
+lv-8307,59,Luke 22:1-13,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_59_ryle_64kb.mp3,996
+lv-8307,60,Luke 22:14-23,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_60_ryle_64kb.mp3,993
+lv-8307,61,Luke 22:24-30,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_61_ryle_64kb.mp3,1039
+lv-8307,62,Luke 22:31-38,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_62_ryle_64kb.mp3,1568
+lv-8307,63,Luke 22:39-46,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_63_ryle_64kb.mp3,1386
+lv-8307,64,Luke 22:47-53,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_64_ryle_64kb.mp3,817
+lv-8307,65,Luke 22:54-62,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_65_ryle_64kb.mp3,819
+lv-8307,66,Luke 22:63-71,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_66_ryle_64kb.mp3,852
+lv-8307,67,Luke 23:1-12,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_67_ryle_64kb.mp3,1031
+lv-8307,68,Luke 23:13-25,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_68_ryle_64kb.mp3,824
+lv-8307,69,Luke 23:26-38,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_69_ryle_64kb.mp3,1293
+lv-8307,70,Luke 23:39-43,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_70_ryle_64kb.mp3,1220
+lv-8307,71,Luke 23:44-49,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_71_ryle_64kb.mp3,833
+lv-8307,72,Luke 23:50-56,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_72_ryle_64kb.mp3,801
+lv-8307,73,Luke 24:1-12,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_73_ryle_64kb.mp3,933
+lv-8307,74,Luke 24:13-35,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_74_ryle_64kb.mp3,1925
+lv-8307,75,Luke 24:36-43,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_75_ryle_64kb.mp3,840
+lv-8307,76,Luke 24:44-49,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_76_ryle_64kb.mp3,1278
+lv-8307,77,Luke 24:50-53,https://archive.org/download/expositorythoughtslukevol2_1409_librivox/expositorythoughtsluke2_77_ryle_64kb.mp3,760
+lv-8435,1,Homily 1: Introduction to the Holy Gospels,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_01_chrysostom_64kb.mp3,2399
+lv-8435,2,Homily 2: MT 1:1 - The Genealogy of Jesus Christ,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_02_chrysostom_64kb.mp3,2206
+lv-8435,3,Homily 3: MT 1:1-16 - The Genealogy of Jesus Christ,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_03_chrysostom_64kb.mp3,1916
+lv-8435,4,"Homily 4: MT 1:17-21 - The Wondrous Birth; Righteous Joseph; (also on anger, vainglory, and voluntary poverty)",https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_04_chrysostom_64kb.mp3,3469
+lv-8435,5,Homily 5: MT 1:22-25 - The Virgin Birth,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_05_chrysostom_64kb.mp3,1861
+lv-8435,6,Homily 6: MT 2:1-3 - The Star and the Magi,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_06_chrysostom_64kb.mp3,2579
+lv-8435,7,Homily 7: MT 2:4-10 - The Star and the Magi continued,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_07_chrysostom_64kb.mp3,2409
+lv-8435,8,Homily 8: MT 2:11-15 - The Flight into Egypt,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_08_chrysostom_64kb.mp3,1608
+lv-8435,9,Homily 9: MT 2:16-23 - The Slaughter of the Innocents,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_09_chrysostom_64kb.mp3,2254
+lv-8435,10,Homily 10: MT 3:1-6 - St John the Baptist,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_10_chrysostom_64kb.mp3,2002
+lv-8435,11,Homily 11: MT 3:7-12 - The Teaching of St John the Baptist,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_11_chrysostom_64kb.mp3,2776
+lv-8435,12,Homily 12: MT 3:13-17 - The Baptism of Jesus Christ,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_12_chrysostom_64kb.mp3,1734
+lv-8435,13,Homily 13: MT 4:1-11 - The Temptation of Jesus Christ,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_13_chrysostom_64kb.mp3,2487
+lv-8435,14,Homily 14: MT 4:12-25 - The Calling of the First Disciples,https://archive.org/download/commentary_gospel_st_matthew_1405_librivox/birthbaptism_14_chrysostom_64kb.mp3,1540
+lv-8456,1,Introduction,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_00_murray_64kb.mp3,1193
+lv-8456,2,The Lack of Prayer,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_01_murray_64kb.mp3,905
+lv-8456,3,The Ministration of the Spirit and Prayer,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_02_murray_64kb.mp3,898
+lv-8456,4,A Model of Intercession,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_03_murray_64kb.mp3,979
+lv-8456,5,Because of his Importunity,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_04_murray_64kb.mp3,1035
+lv-8456,6,The Life that can Pray,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_05_murray_64kb.mp3,1023
+lv-8456,7,Restraining Prayer - Is It Sin?,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_06_murray_64kb.mp3,1132
+lv-8456,8,Who Shall Deliver?,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_07_murray_64kb.mp3,1244
+lv-8456,9,Wilt Thou Be Made Whole?,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_08_murray_64kb.mp3,1067
+lv-8456,10,The Secret of Effectual Prayer,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_09_murray_64kb.mp3,1075
+lv-8456,11,The Spirit of Supplication,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_10_murray_64kb.mp3,1271
+lv-8456,12,In the Name of Christ,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_11_murray_64kb.mp3,1422
+lv-8456,13,My God Will Hear Me,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_12_murray_64kb.mp3,985
+lv-8456,14,Paul a Pattern of Prayer,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_13_murray_64kb.mp3,1148
+lv-8456,15,God Seeks Intercessors,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_14_murray_64kb.mp3,1019
+lv-8456,16,The Coming Revival,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_15_murray_64kb.mp3,1034
+lv-8456,17,Appendix Pt 1 - Pray Without Ceasing: Helps to Intercession,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_16_murray_64kb.mp3,2110
+lv-8456,18,Appendix Pt 2 - Pray Without Ceasing: Helps to Intercession,https://archive.org/download/ministryofintercession_1401_librivox/ministryofintercession_17_murray_64kb.mp3,2152
+lv-8490,1,Question 103 - OF THE GOVERNMENT OF THINGS IN GENERAL (In Eight Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_01_aquinas_64kb.mp3,1920
+lv-8490,2,Question 104 - THE SPECIAL EFFECTS OF THE DIVINE GOVERNMENT (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_02_aquinas_64kb.mp3,1324
+lv-8490,3,Question 105 - OF THE CHANGE OF CREATURES BY GOD (In Eight Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_03_aquinas_64kb.mp3,2150
+lv-8490,4,Question 106 - HOW ONE CREATURE MOVES ANOTHER (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_04_aquinas_64kb.mp3,1274
+lv-8490,5,Question 107 - THE SPEECH OF THE ANGELS (In Five Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_05_aquinas_64kb.mp3,1200
+lv-8490,6,"Question 108 - OF THE ANGELIC DEGREES OF HIERARCHIES AND ORDERS (In Eight Articles), part 1",https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_06_aquinas_64kb.mp3,1217
+lv-8490,7,"Question 108 - OF THE ANGELIC DEGREES OF HIERARCHIES AND ORDERS (In Eight Articles), part 2",https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_07_aquinas_64kb.mp3,2116
+lv-8490,8,Question 109 - THE ORDERING OF THE BAD ANGELS (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_08_aquinas_64kb.mp3,890
+lv-8490,9,Question 110 - HOW ANGELS ACT ON BODIES (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_09_aquinas_64kb.mp3,1425
+lv-8490,10,Question 111 - THE ACTION OF THE ANGELS ON MAN (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_10_aquinas_64kb.mp3,1269
+lv-8490,11,Question 112 - THE MISSION OF THE ANGELS (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_11_aquinas_64kb.mp3,1288
+lv-8490,12,Question 113 - OF THE GUARDIANSHIP OF THE GOOD ANGELS (In Eight Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_12_aquinas_64kb.mp3,2004
+lv-8490,13,Question 114 - OF THE ASSAULTS OF THE DEMONS (In Five Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_13_aquinas_64kb.mp3,1386
+lv-8490,14,Question 115 - OF THE ACTION OF THE CORPOREAL CREATURE (In Six Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_14_aquinas_64kb.mp3,2364
+lv-8490,15,Question 116 - ON FATE (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_15_aquinas_64kb.mp3,828
+lv-8490,16,Question 117 - OF THINGS PERTAINING TO THE ACTION OF MAN (In Four Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_16_aquinas_64kb.mp3,1393
+lv-8490,17,Question 118 - OF THE PRODUCTION OF MAN FROM MAN AS TO THE SOUL (In Three Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_17_aquinas_64kb.mp3,1456
+lv-8490,18,Question 119 - OF THE PROPAGATION OF MAN AS TO THE BODY (In Three Articles),https://archive.org/download/summa_1_05_1405_librivox/summa_theologica1_05_18_aquinas_64kb.mp3,1562
+lv-8502,1,Preface,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_00_spurgeon_64kb.mp3,296
+lv-8502,2,Awakening,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_01_spurgeon_64kb.mp3,546
+lv-8502,3,Jesus Only,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_02_spurgeon_64kb.mp3,628
+lv-8502,4,Faith in the Person of the Lord Jesus,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_03_spurgeon_64kb.mp3,889
+lv-8502,5,Faith very Simple,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_04_spurgeon_64kb.mp3,943
+lv-8502,6,Fearing to Believe,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_05_spurgeon_64kb.mp3,684
+lv-8502,7,Difficulty in the Way of Believing,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_06_spurgeon_64kb.mp3,613
+lv-8502,8,A Helpful Survey of Christ's Work,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_07_spurgeon_64kb.mp3,743
+lv-8502,9,A Real Hinderance to Faith,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_08_spurgeon_64kb.mp3,548
+lv-8502,10,On Raising Questions,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_09_spurgeon_64kb.mp3,535
+lv-8502,11,Without Faith no Salvation,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_10_spurgeon_64kb.mp3,420
+lv-8502,12,To those who have Believed,https://archive.org/download/aroundthewicketgate_1312_librivox/aroundwicketgate_11_spurgeon_64kb.mp3,867
+lv-8533,1,Introduction,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_00_liguori_64kb.mp3,1041
+lv-8533,2,Part I Chapter I Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_01_liguori_64kb.mp3,1210
+lv-8533,3,Part I Chapter I Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_02_liguori_64kb.mp3,969
+lv-8533,4,Part I Chapter I Section 3,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_03_liguori_64kb.mp3,1529
+lv-8533,5,Part I Chapter I Section 4,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_04_liguori_64kb.mp3,1040
+lv-8533,6,Part I Chapter II Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_05_liguori_64kb.mp3,841
+lv-8533,7,Part I Chapter II Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_06_liguori_64kb.mp3,1009
+lv-8533,8,Part I Chapter II Section 3,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_07_liguori_64kb.mp3,1239
+lv-8533,9,Part I Chapter III Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_08_liguori_64kb.mp3,1040
+lv-8533,10,Part I Chapter III Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_09_liguori_64kb.mp3,1284
+lv-8533,11,Part I Chapter IV Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_10_liguori_64kb.mp3,1080
+lv-8533,12,Part I Chapter IV Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_11_liguori_64kb.mp3,1025
+lv-8533,13,Part I Chapter V Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_12_liguori_64kb.mp3,1482
+lv-8533,14,Part I Chapter V Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_13_liguori_64kb.mp3,1219
+lv-8533,15,Part I Chapter VI Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_14_liguori_64kb.mp3,1289
+lv-8533,16,Part I Chapter VI Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_15_liguori_64kb.mp3,917
+lv-8533,17,Part I Chapter VI Section 3,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_16_liguori_64kb.mp3,1159
+lv-8533,18,Part I Chapter VII,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_17_liguori_64kb.mp3,1031
+lv-8533,19,Part I Chapter VIII Section 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_18_liguori_64kb.mp3,1139
+lv-8533,20,Part I Chapter VIII Section 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_19_liguori_64kb.mp3,739
+lv-8533,21,Part I Chapter VIII Section 3,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_20_liguori_64kb.mp3,1252
+lv-8533,22,Part I Chapter IX,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_21_liguori_64kb.mp3,1182
+lv-8533,23,Part I Chapter X,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_22_liguori_64kb.mp3,1331
+lv-8533,24,Part I Some Devout Prayers of Various Saints to the Holy Mother,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_23_liguori_64kb.mp3,1141
+lv-8533,25,Part II Discourse 1,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_24_liguori_64kb.mp3,2803
+lv-8533,26,Part II Discourse 2,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_25_liguori_64kb.mp3,1933
+lv-8533,27,Part II Discourse 3,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_26_liguori_64kb.mp3,1510
+lv-8533,28,Part II Discourse 4,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_27_liguori_64kb.mp3,2151
+lv-8533,29,Part II Discourse 5,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_28_liguori_64kb.mp3,1827
+lv-8533,30,Part II Discourse 6,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_29_liguori_64kb.mp3,1654
+lv-8533,31,Part II Discourse 7,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_30_liguori_64kb.mp3,2065
+lv-8533,32,Part II Discourse 8,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_31_liguori_64kb.mp3,1620
+lv-8533,33,Part II Discourse 9,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_32_liguori_64kb.mp3,1899
+lv-8533,34,"Reflections, First Dolor of St. Simeon",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_33_liguori_64kb.mp3,686
+lv-8533,35,"Reflections, Second Dolor of the Flight of Jesus into Egypt",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_34_liguori_64kb.mp3,624
+lv-8533,36,"Reflections, Third Dolor of the Loss of Jesus in the Temple",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_35_liguori_64kb.mp3,753
+lv-8533,37,"Reflections, Fourth Dolor of the Meeting of Mary with Jesus, When He Went to Death",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_36_liguori_64kb.mp3,714
+lv-8533,38,"Reflections, Fifth Dolor of the Death of Jesus",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_37_liguori_64kb.mp3,815
+lv-8533,39,"Reflections, Sixth Dolor of the Piercing of the Side of Jesus, and His Descent from the Cross",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_38_liguori_64kb.mp3,800
+lv-8533,40,"Reflections, Seventh Dolor of the Burial of the Body of Jesus",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_39_liguori_64kb.mp3,665
+lv-8533,41,"Of the Virtues of the Most Holy Mary, Section 1",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_40_liguori_64kb.mp3,904
+lv-8533,42,"Of the Virtues of the Most Holy Mary, Section 2",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_41_liguori_64kb.mp3,728
+lv-8533,43,"Of the Virtues of the Most Holy Mary, Section 3",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_42_liguori_64kb.mp3,311
+lv-8533,44,"Of the Virtues of the Most Holy Mary, Section 4",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_43_liguori_64kb.mp3,422
+lv-8533,45,"Of the Virtues of the Most Holy Mary, Section 5",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_44_liguori_64kb.mp3,341
+lv-8533,46,"Of the Virtues of the Most Holy Mary, Section 6",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_45_liguori_64kb.mp3,532
+lv-8533,47,"Of the Virtues of the Most Holy Mary, Section 7",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_46_liguori_64kb.mp3,302
+lv-8533,48,"Of the Virtues of the Most Holy Mary, Section 8",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_47_liguori_64kb.mp3,322
+lv-8533,49,"Of the Virtues of the Most Holy Mary, Section 9",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_48_liguori_64kb.mp3,325
+lv-8533,50,"Of the Virtues of the Most Holy Mary, Section 10",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_49_liguori_64kb.mp3,339
+lv-8533,51,Various Practices of the Devotion to the Divine Mother,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_50_liguori_64kb.mp3,3122
+lv-8533,52,"Various Additional Examples Appertaining to the Most Holy Mary, part 1",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_51_liguori_64kb.mp3,2270
+lv-8533,53,"Various Additional Examples Appertaining to the Most Holy Mary, part 2",https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_52_liguori_64kb.mp3,2473
+lv-8533,54,Novena Meditations,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_53_liguori_64kb.mp3,2225
+lv-8533,55,Meditations for Various Feasts of Mary,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_54_liguori_64kb.mp3,1425
+lv-8533,56,Prayers to the Divine Mother for Every Day of the Week,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_55_liguori_64kb.mp3,924
+lv-8533,57,Little Rosary of the Seven Dolors of Mary and of the Immaculate Mary,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_56_liguori_64kb.mp3,604
+lv-8533,58,Various Prayers to Mary,https://archive.org/download/glories_of_mary_amb_1407_librivox/gloriesofmary_57_liguori_64kb.mp3,1209
+lv-8548,1,On Eternity,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_01_wesley_64kb.mp3,1588
+lv-8548,2,On the Trinity,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_02_wesley_64kb.mp3,1148
+lv-8548,3,God's Approbation of His Works,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_03_wesley_64kb.mp3,1356
+lv-8548,4,On the Fall of Man,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_04_wesley_64kb.mp3,1591
+lv-8548,5,On Predestination,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_05_wesley_64kb.mp3,991
+lv-8548,6,God's Love to Fallen Man,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_06_wesley_64kb.mp3,1645
+lv-8548,7,The General Deliverance,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_07_wesley_64kb.mp3,2133
+lv-8548,8,The Mystery of Iniquity,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_08_wesley_64kb.mp3,2561
+lv-8548,9,The End of Christ's Coming,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_09_wesley_64kb.mp3,1874
+lv-8548,10,The General Spread of the Gospel,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_10_wesley_64kb.mp3,1861
+lv-8548,11,The New Creation,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_11_wesley_64kb.mp3,1254
+lv-8548,12,The Duty of Reproving Our Neighbour,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_12_wesley_64kb.mp3,1058
+lv-8548,13,The Signs of the Times,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_13_wesley_64kb.mp3,1250
+lv-8548,14,On Divine Providence,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_14_wesley_64kb.mp3,1676
+lv-8548,15,The Wisdom of God's Counsels,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_15_wesley_64kb.mp3,2080
+lv-8548,16,The Imperfection of Human Knowledge,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_16_wesley_64kb.mp3,2357
+lv-8548,17,The Case of Reason Impartially Considered,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_17_wesley_64kb.mp3,1848
+lv-8548,18,Of Good Angels,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_18_wesley_64kb.mp3,1517
+lv-8548,19,Of Evil Angels,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_19_wesley_64kb.mp3,1847
+lv-8548,20,Of Hell,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_20_wesley_64kb.mp3,2148
+lv-8548,21,Of the Church,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_21_wesley_64kb.mp3,1775
+lv-8548,22,On Schism,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_22_wesley_64kb.mp3,1392
+lv-8548,23,On Perfection,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_23_wesley_64kb.mp3,2386
+lv-8548,24,Spiritual Worship,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_24_wesley_64kb.mp3,1843
+lv-8548,25,Spiritual Idolatry,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_25_wesley_64kb.mp3,1737
+lv-8548,26,On Dissipation,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_26_wesley_64kb.mp3,1431
+lv-8548,27,On Friendship with the World,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_27_wesley_64kb.mp3,1776
+lv-8548,28,In What Sense We Are to Leave the World,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_28_wesley_64kb.mp3,1729
+lv-8548,29,On Temptation,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_29_wesley_64kb.mp3,1471
+lv-8548,30,On Patience,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_30_wesley_64kb.mp3,1202
+lv-8548,31,The Important Question,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_31_wesley_64kb.mp3,1986
+lv-8548,32,On Working Out Our Own Salvation,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_32_wesley_64kb.mp3,1148
+lv-8548,33,A Call to Backsliders,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_33_wesley_64kb.mp3,2465
+lv-8548,34,The Danger of Riches,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_34_wesley_64kb.mp3,2532
+lv-8548,35,On Dress,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_35_wesley_64kb.mp3,1785
+lv-8548,36,The More Excellent Way,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_36_wesley_64kb.mp3,1787
+lv-8548,37,An Israelite Indeed,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_37_wesley_64kb.mp3,1376
+lv-8548,38,On Charity,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_38_wesley_64kb.mp3,1595
+lv-8548,39,On Zeal,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_39_wesley_64kb.mp3,1540
+lv-8548,40,On Redeeming the Time,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_40_wesley_64kb.mp3,1397
+lv-8548,41,On Family Religion,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_41_wesley_64kb.mp3,1641
+lv-8548,42,On the Education of Children,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_42_wesley_64kb.mp3,2111
+lv-8548,43,On Obedience to Parents,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_43_wesley_64kb.mp3,1658
+lv-8548,44,On Obedience to Pastors,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_44_wesley_64kb.mp3,1440
+lv-8548,45,On Visiting the Sick,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_45_wesley_64kb.mp3,1745
+lv-8548,46,The Reward of the Righteous,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_46_wesley_64kb.mp3,1872
+lv-8548,47,On Pleasing All Men,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_47_wesley_64kb.mp3,1370
+lv-8548,48,The Duty of Constant Communion,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_48_wesley_64kb.mp3,1746
+lv-8548,49,Of Former Times,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_49_wesley_64kb.mp3,1588
+lv-8548,50,What is Man?,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_50_wesley_64kb.mp3,1126
+lv-8548,51,On Attending the Church Service,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_51_wesley_64kb.mp3,2234
+lv-8548,52,On Conscience,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_52_wesley_64kb.mp3,1397
+lv-8548,53,On Faith,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_53_wesley_64kb.mp3,1388
+lv-8548,54,On God's Vineyard,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_54_wesley_64kb.mp3,1855
+lv-8548,55,On Riches,https://archive.org/download/sermonssecondseries_1503_librivox/sermonssecondseries_55_wesley_64kb.mp3,1444
+lv-8612,1,i. Preface; ii. Their Eyes Were Opened and They Knew Him,https://archive.org/download/jesus_himself_1402_librivox/jesushimself_01_murray_64kb.mp3,1603
+lv-8612,2,"Lo, I Am With You Alway",https://archive.org/download/jesus_himself_1402_librivox/jesushimself_02_murray_64kb.mp3,1676
+lv-8616,1,Life of Bunyan - Chapter 1,https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_01_bunyon_64kb.mp3,750
+lv-8616,2,Life of Bunyan - Chapter 2,https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_02_bunyon_64kb.mp3,2178
+lv-8616,3,Life of Bunyan - Chapters 3 & 4,https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_03_bunyon_64kb.mp3,1011
+lv-8616,4,Life of Bunyan - Chapters 5 & 6,https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_04_bunyon_64kb.mp3,967
+lv-8616,5,"Life of Bunyan - Chapters 7, 8 & 9",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_05_bunyon_64kb.mp3,2165
+lv-8616,6,"The Pilgrim's Progress, Part I, The Author's Apology for His Book",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_06_bunyon_64kb.mp3,786
+lv-8616,7,"The Pilgrim's Progress, Part I, The First Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_07_bunyon_64kb.mp3,2346
+lv-8616,8,"The Pilgrim's Progress, Part I, The Second Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_08_bunyon_64kb.mp3,1758
+lv-8616,9,"The Pilgrim's Progress, Part I, The Third Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_09_bunyon_64kb.mp3,2311
+lv-8616,10,"The Pilgrim's Progress, Part I, The Fourth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_10_bunyon_64kb.mp3,1452
+lv-8616,11,"The Pilgrim's Progress, Part I, The Fifth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_11_bunyon_64kb.mp3,2687
+lv-8616,12,"The Pilgrim's Progress, Part I, The Sixth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_12_bunyon_64kb.mp3,1573
+lv-8616,13,"The Pilgrim's Progress, Part I, The Seventh Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_13_bunyon_64kb.mp3,2587
+lv-8616,14,"The Pilgrim's Progress, Part I, The Eighth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_14_bunyon_64kb.mp3,534
+lv-8616,15,"The Pilgrim's Progress, Part I, The Ninth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_15_bunyon_64kb.mp3,3550
+lv-8616,16,"The Pilgrim's Progress, Part I, The Tenth Stage, Conclusion",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_16_bunyon_64kb.mp3,1835
+lv-8616,17,"The Pilgrim's Progress, Part II, The Author's Way of Sending Forth his Second Part of The Pilgrim",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_17_bunyon_64kb.mp3,844
+lv-8616,18,"The Pilgrim's Progress, Part II, The First Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_18_bunyon_64kb.mp3,1528
+lv-8616,19,"The Pilgrim's Progress, Part II, The Second Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_19_bunyon_64kb.mp3,1029
+lv-8616,20,"The Pilgrim's Progress, Part II, The Third Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_20_bunyon_64kb.mp3,1897
+lv-8616,21,"The Pilgrim's Progress, Part II, The Fourth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_21_bunyon_64kb.mp3,1156
+lv-8616,22,"The Pilgrim's Progress, Part II, The Fifth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_22_bunyon_64kb.mp3,2329
+lv-8616,23,"The Pilgrim's Progress, Part II, The Sixth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_23_bunyon_64kb.mp3,1344
+lv-8616,24,"The Pilgrim's Progress, Part II, The Seventh Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_24_bunyon_64kb.mp3,4007
+lv-8616,25,"The Pilgrim's Progress, Part II, The Eighth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_25_bunyon_64kb.mp3,1302
+lv-8616,26,"The Pilgrim's Progress, Part II, The Ninth Stage",https://archive.org/download/pilgrimsprogress_1407_librivox/pilgrimprogress_26_bunyon_64kb.mp3,2900
+lv-8653,1,Vol. 1 chapter 1 Homiletic,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_01_macdonald_64kb.mp3,677
+lv-8653,2,Vol. 1 chapter 2 Constance's Birthday,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_02_macdonald_64kb.mp3,2085
+lv-8653,3,Vol. 1 chapter 3 The Sick Chamber,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_03_macdonald_64kb.mp3,1369
+lv-8653,4,Vol. 1 chapter 4 A Sunday Evening,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_04_macdonald_64kb.mp3,1155
+lv-8653,5,Vol. 1 chapter 5 My Dream,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_05_macdonald_64kb.mp3,370
+lv-8653,6,Vol. 1 chapter 6 The New Baby,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_06_macdonald_64kb.mp3,487
+lv-8653,7,Vol. 1 chapter 7 Another Sunday Evening,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_07_macdonald_64kb.mp3,1026
+lv-8653,8,Vol. 1 chapter 8 Theodora's Doom,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_08_macdonald_64kb.mp3,1215
+lv-8653,9,Vol. 1 chapter 9 A Spring chapter,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_09_macdonald_64kb.mp3,1072
+lv-8653,10,Vol. 1 chapter 10 An Important Letter,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_10_macdonald_64kb.mp3,781
+lv-8653,11,Vol. 1 chapter 11 Connie's Dream,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_11_macdonald_64kb.mp3,1022
+lv-8653,12,Vol. 1 chapter 12 The Journey,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_12_macdonald_64kb.mp3,1181
+lv-8653,13,Vol. 1 chapter 13 What We Did When We Arrived,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_13_macdonald_64kb.mp3,1320
+lv-8653,14,Vol. 1 chapter 14 More About Kilkhaven,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_14_macdonald_64kb.mp3,898
+lv-8653,15,vol. 1 chapter 15 The Old Church,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_15_macdonald_64kb.mp3,2117
+lv-8653,16,vol. 1 chapter 16 Connie's Watch Tower,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_16_macdonald_64kb.mp3,1962
+lv-8653,17,Vol. 1 chapter 17 My First Sermon in the Seaboard Parish,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_17_macdonald_64kb.mp3,1546
+lv-8653,18,Vol. 2 chapter 1 Another Sunday Evening,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_18_macdonald_64kb.mp3,1073
+lv-8653,19,Vol. 2 chapter 2 Nice boots,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_19_macdonald_64kb.mp3,2118
+lv-8653,20,Vol. 2 chapter 3 The Blacksmith,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_20_macdonald_64kb.mp3,505
+lv-8653,21,Vol. 2 chapter 4 The Life-Boat,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_21_macdonald_64kb.mp3,1389
+lv-8653,22,Vol. 2 chapter 5 Mr. Percivale,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_22_macdonald_64kb.mp3,1540
+lv-8653,23,Vol. 2 chapter 6 The Shadow of Death,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_23_macdonald_64kb.mp3,2320
+lv-8653,24,Vol. 2 chapter 7 At the Farm,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_24_macdonald_64kb.mp3,1021
+lv-8653,25,Vol. 2 chapter 8 The Keeve,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_25_macdonald_64kb.mp3,1499
+lv-8653,26,Vol. 2 chapter 9 The Walk to Church,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_26_macdonald_64kb.mp3,889
+lv-8653,27,Vol. 2 chapter 10 The Old Castle,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_27_macdonald_64kb.mp3,2874
+lv-8653,28,Vol. 2 chapter 11 Joe and His Trouble,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_28_macdonald_64kb.mp3,2061
+lv-8653,29,Vol. 2 chapter 12 A Small Adventure,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_29_macdonald_64kb.mp3,1920
+lv-8653,30,Vol. 2 chapter 13 The Harvest,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_30_macdonald_64kb.mp3,1641
+lv-8653,31,Vol. 3 chapter 1 A Walk With My Wife,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_31_macdonald_64kb.mp3,1343
+lv-8653,32,Vol. 3 chapter 2 Our Last Shore-Dinner,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_32_macdonald_64kb.mp3,3260
+lv-8653,33,Vol. 3 chapter 3 A Pastoral Visit,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_33_macdonald_64kb.mp3,1150
+lv-8653,34,Vol. 3 chapter 4 The Art of Nature,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_34_macdonald_64kb.mp3,1109
+lv-8653,35,Vol. 3 chapter 5 The Score Spot,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_35_macdonald_64kb.mp3,1540
+lv-8653,36,Vol. 3 chapter 6 The Gathering Storm,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_36_macdonald_64kb.mp3,1351
+lv-8653,37,Vol. 3 chapter 7 The Gathered Storm,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_37_macdonald_64kb.mp3,1922
+lv-8653,38,Vol. 3 chapter 8 The Shipwreck,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_38_macdonald_64kb.mp3,2567
+lv-8653,39,Vol. 3 chapter 9 The Funeral,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_39_macdonald_64kb.mp3,2153
+lv-8653,40,Vol. 3 chapter 10 The Sermon,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_40_macdonald_64kb.mp3,1653
+lv-8653,41,Vol. 3 chapter 11 Changed Plans,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_41_macdonald_64kb.mp3,1103
+lv-8653,42,Vol. 3 chapter 12 The Studio,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_42_macdonald_64kb.mp3,1702
+lv-8653,43,Vol. 3 chapter 13 Home Again,https://archive.org/download/seaboard_parish_1505_librivox/seaboard_parish_43_macdonald_64kb.mp3,682
+lv-8654,1,Preface and Dramatis Personae,https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_00_bunyan_64kb.mp3,582
+lv-8654,2,"Part 1, Chapter 1",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_01_bunyan_64kb.mp3,1868
+lv-8654,3,"Part 1, Chapter 2",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_02_bunyan_64kb.mp3,1535
+lv-8654,4,"Part 1, Chapter 3",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_03_bunyan_64kb.mp3,2206
+lv-8654,5,"Part 1, Chapter 4",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_04_bunyan_64kb.mp3,1327
+lv-8654,6,"Part 1, Chapter 5",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_05_bunyan_64kb.mp3,2118
+lv-8654,7,"Part 1, Chapter 6",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_06_bunyan_64kb.mp3,1522
+lv-8654,8,"Part 1, Chapter 7",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_07_bunyan_64kb.mp3,2151
+lv-8654,9,"Part 1, Chapter 8",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_08_bunyan_64kb.mp3,606
+lv-8654,10,"Part 1, Chapter 9",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_09_bunyan_64kb.mp3,2074
+lv-8654,11,"Part 1, Chapter 10",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_10_bunyan_64kb.mp3,387
+lv-8654,12,"Part 1, Chapter 11",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_11_bunyan_64kb.mp3,1212
+lv-8654,13,"Part 2, Chapter 1 - Courteous Companions",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_12_bunyan_64kb.mp3,1528
+lv-8654,14,"Part 2, Chapter 2 - The Wicket Gate",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_13_bunyan_64kb.mp3,1507
+lv-8654,15,"Part 2, Chapter 3 - The Interpreter's House",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_14_bunyan_64kb.mp3,1476
+lv-8654,16,"Part 2, Chapter 4 - The Cross and the Consequences",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_15_bunyan_64kb.mp3,1121
+lv-8654,17,"Part 2, Chapter 5 - The Palace Beautiful",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_16_bunyan_64kb.mp3,1793
+lv-8654,18,"Part 2, Chapter 6 - The Valley of Humiliation",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_17_bunyan_64kb.mp3,2979
+lv-8654,19,"Part 2, Chapter 7 - Entertained by Gaius",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_18_bunyan_64kb.mp3,2591
+lv-8654,20,"Part 2, Chapter 8 - The Delectable Mountains",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_19_bunyan_64kb.mp3,2401
+lv-8654,21,"Part 2, Chapter 9 - The Enchanted Ground",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_20_bunyan_64kb.mp3,1118
+lv-8654,22,"Part 2, Chapter 10 - The Pilgrims at Home",https://archive.org/download/pilgrims_progress_3_1410_librivox/pilgrimsprogress_21_bunyan_64kb.mp3,1177
+lv-8847,1,Preface and Question 1 - OF MAN'S LAST END (In Eight Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_01_aquinas_64kb.mp3,2454
+lv-8847,2,Question 2 - OF THOSE THINGS IN WHICH MAN'S HAPPINESS CONSISTS (In Eight Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_02_aquinas_64kb.mp3,1877
+lv-8847,3,"Question 3 - WHAT IS HAPPINESS (In Eight Articles), part 1",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_03_aquinas_64kb.mp3,1744
+lv-8847,4,"Question 3 - WHAT IS HAPPINESS (In Eight Articles), part 2",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_04_aquinas_64kb.mp3,1050
+lv-8847,5,Question 4 - OF THOSE THINGS THAT ARE REQUIRED FOR HAPPINESS (In Eight Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_05_aquinas_64kb.mp3,2237
+lv-8847,6,Question 5 - OF THE ATTAINMENT OF HAPPINESS (In Eight Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_06_aquinas_64kb.mp3,2701
+lv-8847,7,"Question 6 - OF THE VOLUNTARY AND THE INVOLUNTARY (In Eight Articles), part 1",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_07_aquinas_64kb.mp3,1441
+lv-8847,8,"Question 6 - OF THE VOLUNTARY AND THE INVOLUNTARY (In Eight Articles), part 2",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_08_aquinas_64kb.mp3,1297
+lv-8847,9,Question 7 - OF THE CIRCUMSTANCES OF HUMAN ACTS (In Four Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_09_aquinas_64kb.mp3,1458
+lv-8847,10,"Question 8 - OF THE WILL, IN REGARD TO WHAT IT WILLS (In Three Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_10_aquinas_64kb.mp3,1154
+lv-8847,11,Question 9 - OF THAT WHICH MOVES THE WILL (In Six Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_11_aquinas_64kb.mp3,2181
+lv-8847,12,Question 10 - OF THE MANNER IN WHICH THE WILL IS MOVED (In Four Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_12_aquinas_64kb.mp3,1561
+lv-8847,13,"Question 11 - OF ENJOYMENT, WHICH IS AN ACT OF THE WILL (In Four Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_13_aquinas_64kb.mp3,1322
+lv-8847,14,Question 12 - OF INTENTION (In Five Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_14_aquinas_64kb.mp3,1505
+lv-8847,15,"Question 13 - OF CHOICE, WHICH IS AN ACT OF THE WILL WITH REGARD TO THE MEANS (In Six Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_15_aquinas_64kb.mp3,1735
+lv-8847,16,"Question 14 - OF COUNSEL, WHICH PRECEDES CHOICE (In Six Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_16_aquinas_64kb.mp3,1516
+lv-8847,17,"Question 15 - OF CONSENT, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS (In Four Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_17_aquinas_64kb.mp3,1030
+lv-8847,18,"Question 16 - OF USE, WHICH IS AN ACT OF THE WILL IN REGARD TO THE MEANS (In Four Articles)",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_18_aquinas_64kb.mp3,958
+lv-8847,19,"Question 17 - OF THE ACTS COMMANDED BY THE WILL (In Nine Articles), part 1",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_19_aquinas_64kb.mp3,1060
+lv-8847,20,"Question 17 - OF THE ACTS COMMANDED BY THE WILL (In Nine Articles), part 2",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_20_aquinas_64kb.mp3,1419
+lv-8847,21,"Question 18 - OF THE GOOD AND EVIL OF HUMAN ACTS, IN GENERAL (In Eleven Articles), part 1",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_21_aquinas_64kb.mp3,1621
+lv-8847,22,"Question 18 - OF THE GOOD AND EVIL OF HUMAN ACTS, IN GENERAL (In Eleven Articles), part 2",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_22_aquinas_64kb.mp3,2171
+lv-8847,23,"Question 19 - OF THE GOODNESS AND MALICE OF THE INTERIOR ACT OF THE WILL (In Ten Articles), part 1",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_23_aquinas_64kb.mp3,3405
+lv-8847,24,"Question 19 - OF THE GOODNESS AND MALICE OF THE INTERIOR ACT OF THE WILL (In Ten Articles), part 2",https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_24_aquinas_64kb.mp3,2119
+lv-8847,25,Question 20 - OF GOODNESS AND MALICE IN EXTERNAL HUMAN ACTIONS (In Six Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_25_aquinas_64kb.mp3,2029
+lv-8847,26,Question 21 - OF THE CONSEQUENCES OF HUMAN ACTIONS BY REASON OF THEIR GOODNESS AND MALICE (In Four Articles),https://archive.org/download/summatheologica06_1507_librivox/summa_theologica2_06_26_aquinas_64kb.mp3,1370
+lv-8849,1,Introduction,https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_00_edwards_64kb.mp3,1104
+lv-8849,2,Concerning the Nature of the Affections and their Importance in Religion (Section 1),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_01_edwards_64kb.mp3,1887
+lv-8849,3,Concerning the Nature of the Affections and their Importance in Religion (Section 2),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_02_edwards_64kb.mp3,2124
+lv-8849,4,Concerning the Nature of the Affections and their Importance in Religion (Section 3),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_03_edwards_64kb.mp3,1224
+lv-8849,5,Concerning the Nature of the Affections and their Importance in Religion (Section 4),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_04_edwards_64kb.mp3,1011
+lv-8849,6,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 1)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_05_edwards_64kb.mp3,1570
+lv-8849,7,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 2)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_06_edwards_64kb.mp3,1978
+lv-8849,8,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 3)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_07_edwards_64kb.mp3,2733
+lv-8849,9,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 4)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_08_edwards_64kb.mp3,868
+lv-8849,10,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 5)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_09_edwards_64kb.mp3,2402
+lv-8849,11,"Showing what are no certain signs that religious affections are gracious, or that they are not (Section 6)",https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_10_edwards_64kb.mp3,1460
+lv-8849,12,Showing what are distinguishing signs of truly gracious and holy affections (Section 1),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_11_edwards_64kb.mp3,2009
+lv-8849,13,Showing what are distinguishing signs of truly gracious and holy affections (Section 2),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_12_edwards_64kb.mp3,1900
+lv-8849,14,Showing what are distinguishing signs of truly gracious and holy affections (Section 3),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_13_edwards_64kb.mp3,1638
+lv-8849,15,Showing what are distinguishing signs of truly gracious and holy affections (Section 4),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_14_edwards_64kb.mp3,2074
+lv-8849,16,Showing what are distinguishing signs of truly gracious and holy affections (Section 5),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_15_edwards_64kb.mp3,2395
+lv-8849,17,Showing what are distinguishing signs of truly gracious and holy affections (Section 6),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_16_edwards_64kb.mp3,2387
+lv-8849,18,Showing what are distinguishing signs of truly gracious and holy affections (Section 7),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_17_edwards_64kb.mp3,2377
+lv-8849,19,Showing what are distinguishing signs of truly gracious and holy affections (Section 8),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_18_edwards_64kb.mp3,2116
+lv-8849,20,Showing what are distinguishing signs of truly gracious and holy affections (Section 9),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_19_edwards_64kb.mp3,1789
+lv-8849,21,Showing what are distinguishing signs of truly gracious and holy affections (Section 10),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_20_edwards_64kb.mp3,1782
+lv-8849,22,Showing what are distinguishing signs of truly gracious and holy affections (Section 11),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_21_edwards_64kb.mp3,1674
+lv-8849,23,Showing what are distinguishing signs of truly gracious and holy affections (Section 12),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_22_edwards_64kb.mp3,1578
+lv-8849,24,Showing what are distinguishing signs of truly gracious and holy affections (Section 13),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_23_edwards_64kb.mp3,1699
+lv-8849,25,Showing what are distinguishing signs of truly gracious and holy affections (Section 14),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_24_edwards_64kb.mp3,872
+lv-8849,26,Showing what are distinguishing signs of truly gracious and holy affections (Section 15),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_25_edwards_64kb.mp3,2628
+lv-8849,27,Showing what are distinguishing signs of truly gracious and holy affections (Section 16),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_26_edwards_64kb.mp3,1236
+lv-8849,28,Showing what are distinguishing signs of truly gracious and holy affections (Section 17),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_27_edwards_64kb.mp3,1776
+lv-8849,29,Showing what are distinguishing signs of truly gracious and holy affections (Section 18),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_28_edwards_64kb.mp3,1075
+lv-8849,30,Showing what are distinguishing signs of truly gracious and holy affections (Section 19),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_29_edwards_64kb.mp3,2185
+lv-8849,31,Showing what are distinguishing signs of truly gracious and holy affections (Section 20),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_30_edwards_64kb.mp3,2189
+lv-8849,32,Showing what are distinguishing signs of truly gracious and holy affections (Section 21),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_31_edwards_64kb.mp3,2375
+lv-8849,33,Showing what are distinguishing signs of truly gracious and holy affections (Section 22),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_32_edwards_64kb.mp3,1949
+lv-8849,34,Showing what are distinguishing signs of truly gracious and holy affections (Section 23),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_33_edwards_64kb.mp3,2200
+lv-8849,35,Showing what are distinguishing signs of truly gracious and holy affections (Section 24),https://archive.org/download/religiousaffections_1501_librivox/religiousaffections_34_edwards_64kb.mp3,2103
