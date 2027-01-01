@@ -1,31 +1,76 @@
-// Checks the audiobook player against a build that has audio for Psalm 23 and First Clement 1 and 2.
-// It fails if the verse or paragraph being read is not highlighted, or if the player stops between sections.
+// Verify real playback against Psalm 23 and First Clement chapters 1 and 2 in local R2.
 // Usage: node scripts/check-listen.mjs http://localhost:8841
+import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
+
 const base = process.argv[2] || 'http://localhost:8841'
-const b = await chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] })
-const p = await b.newPage()
+const browser = await chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] })
+const page = await browser.newPage()
 const problems = []
-p.on('pageerror', (e) => problems.push(`page error: ${e.message}`))
-p.on('response', (r) => { if (r.status() >= 400) problems.push(`${r.status()} ${r.url()}`) })
-const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) problems.push(what) }
-// Waits until the lit element is the expected one; the order of waits proves the order of highlights.
-const litIs = (want, ms = 4000) => p.waitForFunction((w) => { const el = document.querySelector('.reading'); return !!el && (el.getAttribute('data-v') || el.getAttribute('data-b')) === w }, want, { timeout: ms }).then(() => true, () => false)
+page.on('pageerror', (error) => problems.push(error.message))
+page.on('response', (r) => { if (r.status() >= 400) problems.push(`${r.status()} ${r.url()}`) })
 
-await p.goto(`${base}/bible/psalms/23/`)
-await p.click('.desk-tools [data-listen]')
-check(await litIs('1'), 'Psalm 23: verse 1 is lit')
-check(await litIs('2'), 'Psalm 23: then verse 2 is lit')
-check((await p.getAttribute('.desk-tools [data-listen]', 'aria-pressed')) === 'true', 'button shows playing')
+async function checkReading(path, sections) {
+  await page.goto(base + path)
+  const button = page.locator('.desk-tools [data-listen]')
+  assert.equal(await button.count(), 1, `Missing Listen control on ${path}. Check the staged audio manifest.`)
+  const playlist = JSON.parse(await button.getAttribute('data-listen'))
+  assert.deepEqual(playlist.map(item => item.s), sections.map(section => section.id), 'Unexpected audio sections on ' + path)
 
-await p.goto(`${base}/read/first-clement/introductory-note-to-the-first-epistle-of/`)
-const n = await p.evaluate(() => JSON.parse(document.querySelector('[data-listen]').getAttribute('data-listen')).length)
-check(n === 2, `prose page lists both sections with audio (${n})`)
-await p.click('.desk-tools [data-listen]')
-check(await litIs('chapter-1:0'), 'chapter 1, first paragraph lit')
-check(await litIs('chapter-1:1'), 'then chapter 1, second paragraph lit')
-check(await litIs('chapter-2:0', 6000), 'player moves on to chapter 2 by itself')
+  // Start the timeout at playback, after all timing metadata has arrived.
+  const timings = await Promise.all(playlist.map(async item => {
+    const response = await page.request.get(new URL(item.t, base).href)
+    assert.ok(response.ok(), 'Missing timing file ' + item.t)
+    const timing = await response.json()
+    assert.equal(timing.section, item.s)
+    assert.ok(Number.isFinite(timing.duration) && timing.duration > 0, 'Invalid duration for ' + item.s)
+    return timing
+  }))
+  await button.click()
+  let elapsed = 0
+  let previous = 0
+  for (const [i, section] of sections.entries()) {
+    const timing = timings[i]
+    for (const [id, target] of section.highlights) {
+      const start = timing.items.find(item => item.id === id)?.start
+      assert.ok(Number.isFinite(start) && start >= 0 && start < timing.duration, 'Invalid timing for ' + target)
+      const expected = elapsed + start
+      assert.ok(expected >= previous, 'Out-of-order timing for ' + target)
+      // Wait through the recorded speech and allow four seconds for loading and event delivery.
+      const timeout = Math.ceil((expected - previous) * 1000) + 4000
+      await page.waitForFunction(want => {
+        const el = document.querySelector('.reading')
+        return el && (el.getAttribute('data-v') || el.getAttribute('data-b')) === want
+      }, target, { timeout })
+      assert.equal(await button.getAttribute('aria-pressed'), 'true', 'Player stopped at ' + target)
+      console.log('ok', path, target, 'highlighted during playback')
+      previous = expected
+    }
+    elapsed += timing.duration
+  }
+}
 
-await b.close()
-console.log(problems.length ? `\n${problems.length} problem(s):\n${problems.join('\n')}` : '\nlisten checks passed')
-process.exit(problems.length ? 1 : 0)
+try {
+  const checks = [
+    ['/bible/psalms/23/', [{ id: '23', highlights: [['v1', '1'], ['v2', '2']] }]],
+    ['/read/first-clement/introductory-note-to-the-first-epistle-of/', [
+      { id: 'chapter-1', highlights: [['b0', 'chapter-1:0'], ['b1', 'chapter-1:1']] },
+      { id: 'chapter-2', highlights: [['b0', 'chapter-2:0']] },
+    ]],
+  ]
+  for (const [path, sections] of checks) {
+    try {
+      await checkReading(path, sections)
+    } catch (error) {
+      problems.push(`${path} ${error.message}`)
+    }
+  }
+} finally {
+  await browser.close()
+}
+if (problems.length) {
+  console.error(problems.join('\n'))
+  process.exitCode = 1
+} else {
+  console.log('listen checks passed')
+}
