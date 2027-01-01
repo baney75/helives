@@ -1,5 +1,6 @@
 import { serveAudio } from './audio.ts'
 import { isBlockedPath, withSecurityHeaders } from './headers.ts'
+import { serveRecording } from './recordings.ts'
 import { search } from './search.ts'
 
 export interface Env {
@@ -24,6 +25,9 @@ export default {
     if (url.pathname === '/api/search') {
       if (!env.DB) return withSecurityHeaders(new Response(JSON.stringify({ error: 'search offline', results: [] }), { status: 503, headers: { 'content-type': 'application/json' } }))
       return withSecurityHeaders(await search(env.DB, url))
+    }
+    if (url.pathname.startsWith('/recordings/')) {
+      return withSecurityHeaders(await serveRecording(request, env.ASSETS))
     }
     if (url.pathname.startsWith('/audio/')) {
       return withSecurityHeaders(await serveAudio(request, env.AUDIO, url.pathname))

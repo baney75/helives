@@ -335,3 +335,12 @@ kbd { font: 600 0.85em var(--mono); border: 1px solid var(--line); border-radius
   .ev-close { grid-template-columns: 1fr; gap: var(--s4); }
 }
 @media print { .evidence { --fs: 11.5pt; --lh: 1.5; } .ev-quote p, .ev-grade { font-size: 11.5pt; } .ev-verse p, .ev-close .ev-verse p { font-size: 14pt; } .evidence .notice { display: none; } }
+
+.picture-feature { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; gap: var(--s5); margin-bottom: var(--s6); }
+.picture-feature img { display: block; width: 100%; height: auto; border-radius: var(--r1); }
+.picture-feature p { color: var(--muted); }
+.guide-books { display: flex; flex-wrap: wrap; gap: var(--s2); list-style: none; padding: 0; }
+.guide-books a, [data-track] { display: inline-flex; min-height: 44px; align-items: center; }
+.guide-books a { padding: 0 var(--s3); border: 1px solid var(--line); border-radius: var(--r1); }
+.guide-plates .figure img { height: auto; object-fit: contain; background: var(--surface); }
+@media (max-width: 650px) { .picture-feature { grid-template-columns: 1fr; gap: var(--s2); } }
