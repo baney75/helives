@@ -2,6 +2,7 @@
 // Usage: node scripts/check-listen.mjs http://localhost:8841
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
+import { verifyHighlight, verifyTiming } from './playback-proof.mjs'
 
 const base = process.argv[2] || 'http://localhost:8841'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] })
@@ -23,9 +24,25 @@ async function checkReading(path, sections) {
     assert.ok(response.ok(), 'Missing timing file ' + item.t)
     const timing = await response.json()
     assert.equal(timing.section, item.s)
-    assert.ok(Number.isFinite(timing.duration) && timing.duration > 0, 'Invalid duration for ' + item.s)
+    verifyTiming(timing)
     return timing
   }))
+  // The reader plays a detached Audio. Observe native events without replacing playback.
+  await button.evaluate(control => {
+    const play = HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play = function (...args) {
+      HTMLMediaElement.prototype.play = play
+      const audio = this
+      const proof = { stopped: false, ends: [] }
+      audio.addEventListener('pause', () => { if (!audio.ended) proof.stopped = true })
+      audio.addEventListener('ended', () => proof.ends.push(audio.currentTime), true)
+      control.snapshot = () => ({
+        ...proof, position: audio.currentTime, src: audio.currentSrc,
+        playing: !audio.paused && !audio.ended && control.getAttribute('aria-pressed') === 'true',
+      })
+      return play.apply(audio, args)
+    }
+  })
   await button.click()
   let elapsed = 0
   let previous = 0
@@ -42,7 +59,9 @@ async function checkReading(path, sections) {
         const el = document.querySelector('.reading')
         return el && (el.getAttribute('data-v') || el.getAttribute('data-b')) === want
       }, target, { timeout })
-      assert.equal(await button.getAttribute('aria-pressed'), 'true', 'Player stopped at ' + target)
+      const snapshot = await button.evaluate(control => control.snapshot())
+      assert.equal(snapshot.src, new URL(playlist[i].src, base).href)
+      verifyHighlight(snapshot, start, timings.slice(0, i).map(t => t.duration))
       console.log('ok', path, target, 'highlighted during playback')
       previous = expected
     }
