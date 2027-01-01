@@ -2,7 +2,7 @@
 // Usage: node scripts/check-listen.mjs http://localhost:8841
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
-import { verifyHighlight, verifyTiming } from './playback-proof.mjs'
+import { observePlayback, verifyHighlight, verifyTiming, verifyProgress } from './playback-proof.mjs'
 
 const base = process.argv[2] || 'http://localhost:8841'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--autoplay-policy=no-user-gesture-required'] })
@@ -28,21 +28,7 @@ async function checkReading(path, sections) {
     return timing
   }))
   // The reader plays a detached Audio. Observe native events without replacing playback.
-  await button.evaluate(control => {
-    const play = HTMLMediaElement.prototype.play
-    HTMLMediaElement.prototype.play = function (...args) {
-      HTMLMediaElement.prototype.play = play
-      const audio = this
-      const proof = { stopped: false, ends: [] }
-      audio.addEventListener('pause', () => { if (!audio.ended) proof.stopped = true })
-      audio.addEventListener('ended', () => proof.ends.push(audio.currentTime), true)
-      control.snapshot = () => ({
-        ...proof, position: audio.currentTime, src: audio.currentSrc,
-        playing: !audio.paused && !audio.ended && control.getAttribute('aria-pressed') === 'true',
-      })
-      return play.apply(audio, args)
-    }
-  })
+  await button.evaluate(observePlayback)
   await button.click()
   let elapsed = 0
   let previous = 0
@@ -55,13 +41,20 @@ async function checkReading(path, sections) {
       assert.ok(expected >= previous, 'Out-of-order timing for ' + target)
       // Wait through the recorded speech and allow four seconds for loading and event delivery.
       const timeout = Math.ceil((expected - previous) * 1000) + 4000
-      await page.waitForFunction(want => {
-        const el = document.querySelector('.reading')
-        return el && (el.getAttribute('data-v') || el.getAttribute('data-b')) === want
-      }, target, { timeout })
-      const snapshot = await button.evaluate(control => control.snapshot())
-      assert.equal(snapshot.src, new URL(playlist[i].src, base).href)
-      verifyHighlight(snapshot, start, timings.slice(0, i).map(t => t.duration))
+      const observe = async (after, wait) => {
+        const result = await page.waitForFunction(({ want, after }) => {
+          const el = document.querySelector('.reading')
+          if (!el || (el.getAttribute('data-v') || el.getAttribute('data-b')) !== want) return false
+          const state = document.querySelector('.desk-tools [data-listen]').snapshot()
+          return state.position > after && state
+        }, { want: target, after }, { timeout: wait })
+        const snapshot = await result.jsonValue()
+        assert.equal(snapshot.src, new URL(playlist[i].src, base).href)
+        verifyHighlight(snapshot, start, timings.slice(0, i).map(t => t.duration), timing.duration)
+        return snapshot
+      }
+      const first = await observe(-1, timeout)
+      verifyProgress(first, await observe(first.position, 4000))
       console.log('ok', path, target, 'highlighted during playback')
       previous = expected
     }
