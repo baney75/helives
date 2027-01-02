@@ -1,4 +1,5 @@
 import { esc, html, number, plain, raw, readingTime } from './html.mjs'
+import { painting } from './scripture-guides.mjs'
 import { icon } from './icons.mjs'
 import { page } from './layout.mjs'
 import { COLLECTION, COLLECTIONS } from './load.mjs'
@@ -153,6 +154,7 @@ export function homePage(ctx) {
 <p class="continue" id="continue" hidden>Continue reading: <a href="/"></a></p>
 <p class="meta">${number(ctx.works.length)} works · ${number(total)} words · all public domain</p>
 </div>
+<section class="picture-feature">${painting('emmaus', '/guides/')}<div><p class="kicker">An illustrated reading</p><h2><a href="/guides/">Christ across the Testaments</a></h2><p>Where do the disciples recognize Jesus? Look at the hands around Caravaggio’s table, then read the story in Luke. Follow eight scenes from Creation to the New Jerusalem.</p></div></section>
 <section aria-labelledby="lib-h"><div class="sec-head"><h2 id="lib-h">The library</h2><a href="/authors/">All authors by date</a></div>
 <div class="shelves">${cols}</div></section>
 <section aria-labelledby="begin-h"><div class="sec-head"><h2 id="begin-h">Begin here</h2></div><ul class="list">${begin}</ul></section>
@@ -162,6 +164,8 @@ export function homePage(ctx) {
 <li><a href="/maps/">Maps</a><span class="meta">${number(ctx.media.maps.length)} maps</span></li>
 <li><a href="/art/">Art</a><span class="meta">${number(ctx.media.images.length)} works of art</span></li>
 <li><a href="/evidence/">The evidence for Christ</a><span class="meta">${number(ctx.evidence?.parts.length || 0)} parts, with objections</span></li>
+<li><a href="/audiobooks/">Audiobooks</a><span class="meta">Free LibriVox recordings</span></li>
+<li><a href="/sources/">Source collections</a><span class="meta">Near-death research, miracle records and books</span></li>
 <li><a href="/miracles/">Signs and wonders</a><span class="meta">${number(ctx.miracles?.cases.length || 0)} cases, each graded</span></li>
 <li><a href="/articles/">Articles</a><span class="meta">${number(ctx.media.articles.length)} for further reading</span></li>
 <li><a href="/downloads/">Downloads</a><span class="meta">Markdown, TOML and print</span></li>
@@ -479,7 +483,7 @@ export function aboutPage(ctx) {
 <h2 style="margin-top:var(--s6)">Art, maps and video</h2>
 <p>Art and maps are public domain works from Wikimedia Commons, each credited with a link to its source page. Videos are embedded from YouTube and belong to their makers; they load only when you press play.</p>
 <h2 style="margin-top:var(--s6)">Audio</h2>
-<p>Audiobooks are read by a voice model running on our own computer. Every recording is checked against the text by a speech recognizer before it is published.</p>
+<p>Audio in the text reader is read by a voice model running on our own computer. Every recording is checked against the text by a speech recognizer before it is published. The <a href="/audiobooks/">LibriVox collection</a> features volunteer readers and credits each recording.</p>
 <h2 style="margin-top:var(--s6)">Every work</h2>
 <ul class="list">${rows.map((w) => html`<li id="${w.id}"><span><a href="${workUrl(w)}">${w.title}</a><span class="sub">${w.edition}${w.translator ? html`, tr. ${w.translator}` : ''}. ${w.license_basis}. <a href="${w.source_url}" rel="noopener">Digital source</a></span></span></li>`)}</ul>
 </div>`

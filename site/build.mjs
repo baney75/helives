@@ -3,6 +3,9 @@ import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
+import { buildAudiobooks } from './lib/audiobooks.mjs'
+import { buildScriptureGuides } from './lib/scripture-guides.mjs'
+import { buildSourceRecords, readRecords } from './lib/source-records.mjs'
 import { collectionBundles } from './lib/bundles.mjs'
 import { evidenceHub, evidencePart, partUrl } from './lib/evidence.mjs'
 import { ASSET_VERSION, SITE } from './lib/layout.mjs'
@@ -128,6 +131,13 @@ function main() {
   out('/authors/', P.authorsIndex(ctx))
   for (const a of Object.values(lib.authors)) if (ctx.worksByAuthor.get(a.id)?.length && a.id !== 'bible') out(`/authors/${a.id}/`, P.authorPage(ctx, a))
   out('/videos/', P.videosPage(ctx))
+  const sources = join(ROOT, 'data', 'sources')
+  buildScriptureGuides(out, ctx)
+  const sourceDownloads = join(dl, 'sources')
+  mkdirSync(sourceDownloads, { recursive: true })
+  buildSourceRecords(out, sources, sourceDownloads)
+  const catalog = name => readRecords(sources, name, join(sourceDownloads, name + '.csv'))
+  buildAudiobooks(out, catalog('audiobooks'), catalog('audiotracks'))
   out('/articles/', P.articlesPage(ctx))
   if (ctx.evidence) {
     out('/evidence/', evidenceHub(ctx))
